@@ -28,25 +28,25 @@ scripts below in order (step numbers below).
 | Article | Label | File | Produced by |
 |---|---|---|---|
 | Fig. 1 | `fig:graphical` | `article/results/figures/graphical_abstract_r1.html` | HTML page from which the PNG of Fig. 1 was rendered |
-| Table I | `tab:params` | — | written by hand (settings of `article/code/matlab/Revisao_R1.m` and `article/code/matlab/Revisao_R1x.m`) |
-| Table II | `tab:exact` | `article/results/tables/tab_exact.tex` | `article/code/python/tabelas_r1.py` (step 7), from `article/exact/fronts/` |
+| Table 1 | `tab:params` | — | written by hand (settings of `article/code/matlab/Revisao_R1.m` and `article/code/matlab/Revisao_R1x.m`) |
+| Table 2 | `tab:exact` | `article/results/tables/tab_exact.tex` | `article/code/python/tabelas_r1.py` (step 7), from `article/exact/fronts/` |
 | Fig. 2 | `fig:exact` | `article/results/figures/fig_exact_fronts.png` | `article/code/python/figuras_r1.py` (step 8) |
 | Fig. 3 | `fig:front` | `article/results/figures/fig_front.png` | `article/code/python/figuras_r1.py` (step 8), from the checkpoints of `est` and `comp` |
 | Fig. 4 | `fig:consolidation` | `article/results/figures/fig_consolidation.png`; `article/results/consolidation/consolidacao.csv` | `article/code/python/consolidacao_r1.py` (step 5), `article/code/python/figuras_r1.py` (step 8) |
-| Table III | `tab:deterministic` | `article/results/tables/tab_deterministic.tex`; `article/results/deterministic/` | `article/code/python/deterministicos_r1.py` (step 4), `article/code/python/tabelas_r1.py` (step 7) |
-| Table IV | `tab:comparison` | `article/results/tables/tab_comparison.tex`; `article/results/statistics/principal_*` | `article/code/python/estatistica_r1.py` (step 2), `article/code/python/tabelas_r1.py` |
+| Table 3 | `tab:deterministic` | `article/results/tables/tab_deterministic.tex`; `article/results/deterministic/` | `article/code/python/deterministicos_r1.py` (step 4), `article/code/python/tabelas_r1.py` (step 7) |
+| Table 4 | `tab:comparison` | `article/results/tables/tab_comparison.tex`; `article/results/statistics/principal_*` | `article/code/python/estatistica_r1.py` (step 2), `article/code/python/tabelas_r1.py` |
 | Fig. 5 | `fig:cd` | `article/results/figures/fig_cd.png` | `article/code/python/figuras_r1.py`, from `article/results/statistics/` |
-| Table V | `tab:settings` | `article/results/tables/settings.tex`; `article/results/statistics/parametros_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
-| Table VI | `tab:factorial` | `article/results/tables/tab_factorial.tex`; `article/results/factorial/`, `article/results/statistics/fatorial_*` | `article/code/python/fatorial_r1.py` (step 3), `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
-| Table VII | `tab:controls` | `article/results/tables/controls.tex`; `article/results/statistics/controle_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
-| Table VIII | `tab:multichild` | `article/results/tables/multichild.tex`; `article/results/statistics/multifilho_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 5 | `tab:settings` | `article/results/tables/settings.tex`; `article/results/statistics/parametros_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 6 | `tab:factorial` | `article/results/tables/tab_factorial.tex`; `article/results/factorial/`, `article/results/statistics/fatorial_*` | `article/code/python/fatorial_r1.py` (step 3), `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 7 | `tab:controls` | `article/results/tables/controls.tex`; `article/results/statistics/controle_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 8 | `tab:multichild` | `article/results/tables/multichild.tex`; `article/results/statistics/multifilho_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
 | Fig. 6 | `fig:msweep` | `article/results/figures/fig_msweep.png` | `article/code/python/figuras_r1.py` |
-| Table IX | `tab:encoding` | `article/results/tables/encoding.tex`; `article/results/statistics/codificacao_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
-| Table X | `tab:repair` | `article/results/tables/repair.tex`; `article/results/statistics/reparo_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 9 | `tab:encoding` | `article/results/tables/encoding.tex`; `article/results/statistics/codificacao_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 10 | `tab:repair` | `article/results/tables/repair.tex`; `article/results/statistics/reparo_*` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
 | Fig. 7 | `fig:speedup` | `article/results/figures/fig_speedup.png`; `article/results/timing/tempo_paralelo_*.csv` | `article/code/python/tempo_r1.py` (step 6), `article/code/python/figuras_r1.py` |
-| Table XI | `tab:timing` | `article/results/tables/tab_timing.tex` (= `article/results/timing/tab_timing.tex`) | `article/code/python/montar_tempo_final.py`, `article/code/python/tempo_r1.py` (step 6) |
-| Tables XII–XIV | `tab:full-hv`, `tab:full-igdp`, `tab:full-igd` | `article/results/tables/full-hv.tex`, `article/results/tables/full-igdp.tex`, `article/results/tables/full-igd.tex` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
-| Table XV | `tab:descriptive` | `article/results/tables/tab_descriptive.tex` | `article/code/python/tabelas_r1.py`, from `article/results/metrics/metricas_todas.csv` |
+| Table 11 | `tab:timing` | `article/results/tables/tab_timing.tex` (= `article/results/timing/tab_timing.tex`) | `article/code/python/montar_tempo_final.py`, `article/code/python/tempo_r1.py` (step 6) |
+| Tables 12–14 | `tab:full-hv`, `tab:full-igdp`, `tab:full-igd` | `article/results/tables/full-hv.tex`, `article/results/tables/full-igdp.tex`, `article/results/tables/full-igd.tex` | `article/code/python/estatistica_r1.py`, `article/code/python/tabelas_r1.py` |
+| Table 15 | `tab:descriptive` | `article/results/tables/tab_descriptive.tex` | `article/code/python/tabelas_r1.py`, from `article/results/metrics/metricas_todas.csv` |
 
 Numbers quoted in the text come from the same files and from:
 `article/results/metrics/metricas_todas.csv` (indicators of each of the 4,200 runs of the quality
@@ -68,7 +68,7 @@ figures that are not in the article (`article/results/figures/fig_boxplot.png`,
 
 `article/configurations.csv` lists every configuration, one row per source and configuration, with
 the columns `source`, `config` (configuration name in the checkpoints), `article_label` (label in
-the article; for the twelve cells of the factorial design, the terms of Table VI: mutation,
+the article; for the twelve cells of the factorial design, the terms of Table 6: mutation,
 control of F and Cr, bound correction), `description`, `role`, `repeats` (for the repetitions
 `diag` and `fatdiag`, the configuration of `est` or `abl` that is repeated), `test_families`
 (families of statistical tests in which the configuration takes part), `K`, `runs_per_K` and
@@ -105,7 +105,8 @@ the lexicographic local search of the first version are single runs (Section 7 a
 | `timing_session2` | `article/runs/timing/complete_runs/session2/` | 11 | 5, 13 | 110 | timing of complete runs, seeds 1 to 5 |
 
 In total, 4,200 runs with indicators, 540 diagnostic runs and 275 timing runs of complete runs
-(5,015), besides the 60 master–slave timing runs of Section 6, which record only times.
+(5,015), besides the 60 master–slave timing runs of Section 6, which record their times and memory
+use but not their approximations.
 
 The eleven algorithms of the comparison are MO-MC-SHADE, MO-MCDE, NSGA-II and MOEA/D (`est`), GDE3
 (`abl`), and SPEA2, SMS-EMOA, MOEA/D-DE, MOSaDE, MO-SHADE and MOPSO (`comp`). The sources `est` and
@@ -123,7 +124,7 @@ diagnostics of these configurations come from `diag` and `fatdiag`.
 to no test family (`est:MOPSO`, `abl:MC_MOPSO`).
 
 GDE3 is the factorial cell (rand/1, fixed F = 0.5 and Cr = 0.9, clipping) with the settings of
-Table I. In the comparison it is represented by `abl:GDE3`; the factorial uses the cell
+Table 1. In the comparison it is represented by `abl:GDE3`; the factorial uses the cell
 `fat:FAT_rand1_fixed_clip_M1`, which was run anew and is equivalent to it, but not identical run by
 run, since the two differ in the random-number stream. The timing runs use this factorial cell for
 GDE3.
@@ -273,7 +274,7 @@ docstring.
 
 ## 6. Running time
 
-Three measurements (Section IV-G and Table XI of the article), all on 2026-12-09 on the workstation
+Three measurements (Section IV-G and Table 11 of the article), all on 2026-12-09 on the workstation
 described in the article, with MATLAB R2021a; times of day are local time (Brasília, UTC−3):
 
 - **Cost of one evaluation** (part A of `article/code/matlab/Tempo_R1.m` and
@@ -281,21 +282,24 @@ described in the article, with MATLAB R2021a; times of day are local time (Bras�
   evaluations per session: 5 numbers of workers × 2 values of M × 3 delays), in two sessions
   (15:50–16:13 and 18:00–18:24): `article/runs/timing/evaluation_and_parallel/session1/` and
   `article/runs/timing/evaluation_and_parallel/session2/` (`tempo_avaliacao.csv`,
-  `tempo_paralelo.csv`, `log_tempo.txt`). Part C records only times, not approximations. Table XI(a)
-  takes the minimum of the six repetitions of the two sessions; Fig. 7 shows the geometric mean of
-  the two sessions with their range.
+  `tempo_paralelo.csv`, `log_tempo.txt`). Part C records times and memory use, but not
+  approximations. Table 11(a) takes the minimum of the six repetitions of the two sessions; Fig. 7
+  shows the geometric mean of the two sessions with their range.
 - **Complete runs** of the eleven algorithms, seeds 1 to 5, five runs at a time (group `tempo` of
   `article/code/matlab/Revisao_R1x.m`, started by `article/code/matlab/rodar_tempo.m` and
   `article/code/matlab/rodar_tempo_b.m`): `article/runs/timing/complete_runs/session1/` (K = 13, 5,
   2; 13:48–15:50) and `article/runs/timing/complete_runs/session2/` (K = 13, 5; 16:14–17:05). The
   `log.txt` of each folder gives the start of the session and the duration of each configuration,
-  in the order in which they ran. Session 1 coincided with another computation on the workstation
-  from about 13:52 to about 14:14, that is, during most of the runs for K = 13 and the first three
-  configurations of K = 5 (the fourth, SPEA2, started at 14:12). All runs for K = 13 and K = 5 were
-  repeated in session 2. Table XI(b) uses K = 2 from session 1 and K = 5 and 13 from session 2;
-  `article/code/python/montar_tempo_final.py` assembles this set from the two sessions. Over the
-  eleven algorithms, the median times of K = 5 in the two sessions differ by a factor of at most 1.54
-  (at most 1.35 for the eight configurations run after 14:12).
+  in the order in which they ran. Other computations ran on the workstation during both sessions.
+  In session 1, heavier computations coincided with all runs for K = 13 (13:50–14:05) and with the
+  first 9 of the 11 configurations of K = 5 (14:05–14:39); the last two configurations of K = 5,
+  NSGA-II and MOEA/D (14:39–14:44), and the runs for K = 2 (14:44–15:50) ran alongside shorter
+  jobs only, as did session 2. All runs for K = 13 and K = 5 were therefore repeated in session 2.
+  Table 11(b) uses K = 2 from session 1 and K = 5 and 13 from session 2;
+  `article/code/python/montar_tempo_final.py` assembles this set from the two sessions.
+  Between the two sessions, the median time of each of the eleven algorithms for K = 5 changed by a
+  factor of at most 1.54, and the article does not interpret differences in wall-clock time between
+  algorithms smaller than a factor of about 1.6.
 
 `article/code/python/tempo_r1.py` computes `article/results/timing/` from these files (step 6 of
 `article/code/python/reproduzir.sh`).
@@ -342,13 +346,13 @@ regions (`regions/`). With the versions of `article/code/python/requirements.txt
 `metricas_execucoes.csv` is identical byte for byte to `article/results/metrics/metricas_todas.csv`,
 and every other output that has a file of the same name in `article/results/` is identical byte for
 byte to it, including the PNG figures, except the times of the AHP-, PROMETHEE- and ELECTRE-type
-rules in `det/deterministicos.csv` and `tab/tab_deterministic.tex`, which are measured anew. Table XI
+rules in `det/deterministicos.csv` and `tab/tab_deterministic.tex`, which are measured anew. Table 11
 comes out as `tempo/tab_timing.tex`, identical to `article/results/timing/tab_timing.tex` and to
 `article/results/tables/tab_timing.tex`, and the log `tempo/log.txt` is identical to
 `article/results/timing/log.txt`. The other outputs are not stored in `article/results/`:
-`tab/exatas_resumo.csv` (an auxiliary summary of the exact fronts behind Table II),
+`tab/exatas_resumo.csv` (an auxiliary summary of the exact fronts behind Table 2),
 `faixas_reparo.txt` (the ranges of the repair diagnostics quoted in the text), `tempo_ck/` (the 33
-checkpoints behind Table XI(b), copied by `article/code/python/montar_tempo_final.py` and identical
+checkpoints behind Table 11(b), copied by `article/code/python/montar_tempo_final.py` and identical
 to those of `article/runs/timing/complete_runs/`) and the `*.log` files of the steps. The tables in
 `article/results/tables/` are the generated versions; four of them were edited by hand in the article
 (`article/results/tables/README.md`). The approximations of `article/runs/approximations/` are
@@ -400,10 +404,11 @@ SciPy 1.18 with HiGHS).
   repetitions `diag` and `fatdiag`; the other 630 runs of the first version (450 of `abl`: GDE3,
   MC-NSGA-II with M = 1 and 4, MO-MC-SHADE with M = 2 and 8; and 180 that the article does not
   use: `est:MOPSO` and `abl:MC_MOPSO`) have objective vectors only.
-- The 60 master–slave timing runs (part C of Section 6) record only times.
+- The 60 master–slave timing runs (part C of Section 6) record their times and memory use but not
+  their approximations.
 - The factorial cell `FAT_rand1_fixed_clip_M1` is equivalent to GDE3 (`abl:GDE3`) but not identical
   to it run by run (Section 3).
-- Four tables of the article were edited by hand after generation, and Table I was written by hand
+- Four tables of the article were edited by hand after generation, and Table 1 was written by hand
   (`article/results/tables/README.md`).
 - The running times of the AHP-, PROMETHEE- and ELECTRE-type rules are measured at each run of
   `article/code/python/deterministicos_r1.py` and change from run to run.

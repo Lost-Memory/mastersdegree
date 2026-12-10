@@ -16,7 +16,12 @@ The DOI above is the concept DOI; it resolves to the latest version.
 
 ## Versions
 
-- **v2.0.0** (2026-12-09, this version) accompanies the article
+- **v2.0.1** (2026-12-10, this version) corrects the documentation of v2.0.0: the description of
+  the sessions of the timed complete runs, the numbering of the tables of the article (Table 1 to
+  Table 15, as printed) and the description of what the master–slave timing runs record. Data and
+  results are unchanged, and the code changes only in two docstrings (see
+  [`CHANGELOG.md`](CHANGELOG.md)).
+- **v2.0.0** (2026-12-09) accompanies the article
   M. Crepaldi da Silva, G. A. Lovón Canchumani, and R. C. Thom de Souza, "Multi-Child Differential
   Evolution for Low-Carbon Rare Earth Supplier Selection: An Exact-Front Benchmark and Ablation
   Study," *IEEE Access* (under review).
@@ -25,10 +30,10 @@ The DOI above is the concept DOI; it resolves to the latest version.
   repeated runs made for the article, the approximation returned by every run of the quality
   experiments and of the timed complete runs as CSV (including the reused runs of the first
   version), the Python analysis code and all results, tables and figures. The 60 master–slave
-  timing runs record only times, and the single runs (MO-SMAC-PE, lexicographic local search, MILP
-  and scoring rules) are in `results/` and `article/results/deterministic/`. It also adds material
-  of the first version that the article reuses or that the dissertation promised for a later version
-  (see [`CHANGELOG.md`](CHANGELOG.md)).
+  timing runs record their times and memory use but not their approximations, and the single runs
+  (MO-SMAC-PE, lexicographic local search, MILP and scoring rules) are in `results/` and
+  `article/results/deterministic/`. It also adds material of the first version that the article
+  reuses or that the dissertation promised for a later version (see [`CHANGELOG.md`](CHANGELOG.md)).
 - **v1.0.0** (July 2026) is the material of the master's dissertation *Multi-objective Optimization
   of the Rare Earth Supply Chain: Adaptive Multi-child Differential Evolution Approaches for the
   Trade-off between Costs and Decarbonization* (in Portuguese: *Otimização Multiobjetivo da Cadeia de

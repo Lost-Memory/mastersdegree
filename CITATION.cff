@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below. If you use the exact fronts or the experimental results, please also cite the article listed under references."
 type: software
 title: "Multi-objective supplier selection for rare-earth-oxide production — dataset and code"
-version: "2.0.0"
-date-released: "2026-12-09"
+version: "2.0.1"
+date-released: "2026-12-10"
 doi: "10.5281/zenodo.21481073"
 license:
   - MIT
@@ -34,9 +34,11 @@ abstract: >-
   the repeated runs of the article (eleven algorithms, factorial ablation with control cells,
   multi-child, settings, encoding and repair experiments, 30 paired runs for K in {2, 5, 13},
   and timing), with the approximation returned by every run of the quality experiments and of
-  the timed complete runs (the master-slave timing runs record only times); and the Python
-  code that computes the indicators, statistical tests, tables and figures. The material of
-  the first version (master's dissertation, v1.0.0) is kept, with an errata.
+  the timed complete runs (the master-slave timing runs record their times and memory use but
+  not their approximations); and the Python code that computes the indicators, statistical
+  tests, tables and figures. The material of the first version (master's dissertation,
+  v1.0.0) is kept, with an errata. Version 2.0.1 corrects the documentation of version
+  2.0.0; data and results are unchanged, and the code changes only in two docstrings.
 keywords:
   - "multi-objective optimization"
   - "sustainable supplier selection"

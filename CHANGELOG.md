@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.0.1 — 2026-12-10
+
+Corrections to the documentation of v2.0.0. Data and results are unchanged, and the code changes
+only in two docstrings.
+
+### Changed
+
+- `article/README.md`, Section 6: the description of the two sessions of timed complete runs was
+  corrected. Other computations ran on the workstation during both sessions; in session 1, heavier
+  computations coincided with all runs for K = 13 and with the first 9 of the 11 configurations of
+  K = 5 (until about 14:39), not only with part of them as stated in v2.0.0. The change between the
+  two sessions is now given only for all eleven algorithms (a factor of at most 1.54 in the median
+  time for K = 5); the bound given in v2.0.0 for a subset of eight configurations was removed, since
+  six of those eight configurations also coincided with the heavier computations.
+- Tables of the article are numbered in Arabic numerals, as printed in the article (Table 1 to
+  Table 15), in `article/README.md`, `article/results/tables/README.md` and the docstrings of
+  `article/code/python/smac_tempo.py` and `article/code/python/montar_tempo_final.py`.
+- The 60 master–slave timing runs are described as recording their times and memory use but not
+  their approximations in `README.md`, `article/README.md`, `CITATION.cff`, `.zenodo.json` and the
+  2.0.0 entry of this file.
+- `README.md`: list of versions; `CITATION.cff` and `.zenodo.json`: version 2.0.1 and a sentence on
+  this version; `LICENSE-DATA.md`: the suggested attribution cites version 2.0.1.
+
 ## 2.0.0 — 2026-12-09
 
 Accompanies the article "Multi-Child Differential Evolution for Low-Carbon Rare Earth Supplier
@@ -20,8 +43,9 @@ G. A. Lovón Canchumani and R. C. Thom de Souza (IEEE Access, under review).
     and, in `article/runs/approximations/`, the approximation returned by every run of the quality
     experiments and of the timed complete runs, including the runs of the first version that are in
     `results/estatistica_out/` and `results/ablacao_out/`, as CSV. The 60 master–slave timing runs
-    record only times; the single runs (MO-SMAC-PE, lexicographic local search, MILP and scoring
-    rules) are in `results/` and `article/results/deterministic/`;
+    record their times and memory use but not their approximations; the single runs (MO-SMAC-PE,
+    lexicographic local search, MILP and scoring rules) are in `results/` and
+    `article/results/deterministic/`;
   - `article/results/`: indicators of all 4,200 runs, statistical tests, factorial analysis,
     deterministic baselines, consolidation, diagnostics, coverage by region, timing, the LaTeX
     tables and the figures;

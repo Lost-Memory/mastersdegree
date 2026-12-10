@@ -13,7 +13,7 @@ spent optimizing:
   evaluation time  = sum of the field 'time' of the trials (time spent inside the objective
                      function).
 
-For the two runs in results/mosmac_5000 this gives 74,251 s and 74,164 s (wall-clock; Table III of
+For the two runs in results/mosmac_5000 this gives 74,251 s and 74,164 s (wall-clock; Table 3 of
 the article) and 0.44 s and 3.56 s (evaluation).
 
 Usage (from the repository root):

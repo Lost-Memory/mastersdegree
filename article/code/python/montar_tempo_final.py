@@ -1,7 +1,7 @@
-"""Assemble the checkpoint set behind Table XI(b) (complete runs, wall-clock time per run).
+"""Assemble the checkpoint set behind Table 11(b) (complete runs, wall-clock time per run).
 
 The timing runs (group 'tempo' of Revisao_R1x.m: 11 algorithms, 5 seeds, K = 13, 5, 2) were made in
-two sessions. Session 1 covers K = 13, 5 and 2; session 2 repeated K = 13 and 5. Table XI(b) uses
+two sessions. Session 1 covers K = 13, 5 and 2; session 2 repeated K = 13 and 5. Table 11(b) uses
 K = 2 from session 1 and K = 5 and 13 from session 2. This script copies those 33 checkpoints into
 --out (a new or empty folder) and, with --ref, checks by MD5 that the result is identical to a
 reference folder.

@@ -16,7 +16,7 @@ indicate if changes were made.
 
 > Crepaldi da Silva, M., Lovón Canchumani, G. A., & Thom de Souza, R. C. (2026).
 > *Multi-objective supplier selection for rare-earth-oxide
-> production — dataset and code* (Version 2.0.0) [Data set and software]. Zenodo.
+> production — dataset and code* (Version 2.0.1) [Data set and software]. Zenodo.
 > https://doi.org/10.5281/zenodo.21481073. CC BY 4.0.
 
 If you use the exact fronts or the experimental results, please also cite the article that the
