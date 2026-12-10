@@ -1,0 +1,39 @@
+{
+  "upload_type": "software",
+  "title": "Multi-objective supplier selection for rare-earth-oxide production — dataset and code",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "name": "Crepaldi da Silva, Mateus",
+      "affiliation": "State University of Maringá (UEM)",
+      "orcid": "0009-0004-0965-4497"
+    },
+    {
+      "name": "Lovón Canchumani, Giancarlo Alfonso",
+      "affiliation": "Federal University of Paraná (UFPR)",
+      "orcid": "0000-0002-6940-0032"
+    },
+    {
+      "name": "Thom de Souza, Rodrigo Clemente",
+      "affiliation": "State University of Maringá (UEM); Federal University of Paraná (UFPR)",
+      "orcid": "0000-0003-2435-8528"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "multi-objective optimization",
+    "sustainable supplier selection",
+    "rare earth elements",
+    "Pareto front",
+    "exact Pareto front",
+    "dynamic programming",
+    "differential evolution",
+    "ablation study",
+    "benchmarking",
+    "life cycle assessment",
+    "p-median problem"
+  ],
+  "description": "<p>Open dataset and code for bi-objective supplier selection (cost versus global warming potential) in rare-earth-oxide production: 13 inputs with 500 candidate suppliers each, expanded from a 13 x 4 life cycle inventory, without and with a limit of K distinct suppliers.</p><p>Version 2.0.0 accompanies the article <em>Multi-Child Differential Evolution for Low-Carbon Rare Earth Supplier Selection: An Exact-Front Benchmark and Ablation Study</em> (IEEE Access, under review). It adds the exact Pareto fronts for K = 1, ..., 13 with the supplier assignment of every point, the code of the dynamic program and of its verification, the MATLAB code and the checkpoints of the repeated runs of the article, the approximation returned by every run of the quality experiments and of the timed complete runs (the master-slave timing runs record only times), and the Python code and results of the analysis (indicators, statistical tests, tables, figures, timing). The material of the first version (master's dissertation, v1.0.0) is kept, with an errata.</p><p>The code is licensed under the MIT License; the data and results are licensed under CC BY 4.0. Only aggregated cost and GWP values are distributed; the Ecoinvent database itself requires a separate license.</p>",
+  "notes": "This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Finance Code 001. Version 2.0.0 accompanies the article \"Multi-Child Differential Evolution for Low-Carbon Rare Earth Supplier Selection: An Exact-Front Benchmark and Ablation Study\" by M. Crepaldi da Silva, G. A. Lovón Canchumani and R. C. Thom de Souza (IEEE Access, under review)."
+}

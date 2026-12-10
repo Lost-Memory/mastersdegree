@@ -1,0 +1,44 @@
+{
+ "instancias": 16,
+ "comparacoes_dp_K": 73,
+ "divergencias_dp": [],
+ "divergencias_internas": [],
+ "problemas_linhas_dp": [],
+ "erros_dp": [],
+ "por_tipo": {
+  "empates_0a3": {
+   "instancias": 2,
+   "K": 9
+  },
+  "empates_0a1": {
+   "instancias": 2,
+   "K": 9
+  },
+  "negcorr_exata": {
+   "instancias": 2,
+   "K": 9
+  },
+  "negcorr_ruido": {
+   "instancias": 2,
+   "K": 11
+  },
+  "uniforme": {
+   "instancias": 2,
+   "K": 10
+  },
+  "colunas_duplicadas": {
+   "instancias": 2,
+   "K": 9
+  },
+  "linhas_estruturadas": {
+   "instancias": 2,
+   "K": 7
+  },
+  "constante_por_linha": {
+   "instancias": 2,
+   "K": 9
+  }
+ },
+ "pontos_total_por_K": 1746,
+ "seg": 15.7
+}

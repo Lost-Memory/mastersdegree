@@ -1,0 +1,81 @@
+source,config,article_label,description,role,repeats,test_families,K,runs_per_K,runs
+est,MOEAD_AV,MOEA/D,"MOEA/D (labeled MOEA/D-AV in the first version; a standard MOEA/D, see ERRATA.md)",first version (results/estatistica_out),,comparison;settings,2;5;13,30;30;30,90
+est,MOPSO,MOPSO (first version),"MOPSO of the first version (repository and budget defects, see ERRATA.md); not used in the article",first version (results/estatistica_out),,,2;5;13,30;30;30,90
+est,MO_MCDE,MO-MCDE,"multi-child DE, M = 4, rand/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping; first-version run",first version (results/estatistica_out),,comparison;multichild;encoding,2;5;13,30;30;30,90
+est,MO_MCSHADE,MO-MC-SHADE,"multi-child DE, M = 4, current-to-pbest/1, SHADE memory, midpoint; first-version run",first version (results/estatistica_out),,comparison;multichild;encoding;repair,2;5;13,30;30;30,90
+est,NSGA2,NSGA-II,"NSGA-II, settings of the first version",first version (results/estatistica_out),,comparison;multichild;encoding;repair;settings,2;5;13,30;30;30,90
+abl,GDE3,GDE3,"GDE3 (F = 0.5, Cr = 0.9); first-version ablation run",first version (results/ablacao_out),,comparison,2;5;13,30;30;30,90
+abl,MC_MOPSO,MC-MOPSO (first version),multi-child MOPSO on the defective MOPSO of the first version; not used in the article,first version (results/ablacao_out),,,2;5;13,30;30;30,90
+abl,MC_NSGA2,MC-NSGA-II M=4,"multi-child NSGA-II, M = 4; first-version ablation run",first version (results/ablacao_out),,multichild,2;5;13,30;30;30,90
+abl,MC_NSGA2_M1,MC-NSGA-II M=1,"multi-child NSGA-II, M = 1; first-version ablation run",first version (results/ablacao_out),,multichild,2;5;13,30;30;30,90
+abl,MO_MCDE_M1,"rand/1, dithered, clipping (MO-MCDE, M = 1)","MO-MCDE with M = 1 (factorial cell rand/1, dithered, clipping); first-version ablation run",first version (results/ablacao_out),,factorial;multichild,2;5;13,30;30;30,90
+abl,MO_MCSHADE_M1,"current-to-pbest/1, memory, midpoint (MO-MC-SHADE, M = 1)","MO-MC-SHADE with M = 1 (factorial cell current-to-pbest/1, memory, midpoint); first-version ablation run",first version (results/ablacao_out),,factorial;multichild;controls,2;5;13,30;30;30,90
+abl,MO_MCSHADE_M2,MO-MC-SHADE M=2,MO-MC-SHADE with M = 2; first-version ablation run,first version (results/ablacao_out),,multichild,2;5;13,30;30;30,90
+abl,MO_MCSHADE_M8,MO-MC-SHADE M=8,MO-MC-SHADE with M = 8; first-version ablation run,first version (results/ablacao_out),,multichild,2;5;13,30;30;30,90
+comp,MOEADDE,MOEA/D-DE,"MOEA/D-DE (T = 20, delta = 0.9, nr = 2, F = 0.5, CR = 1.0)",repeated-run experiment,,comparison,2;5;13,30;30;30,90
+comp,MOPSO_C,MOPSO,"MOPSO with adaptive grid, corrected repository, 1,500 iterations",repeated-run experiment,,comparison;multichild;settings,2;5;13,30;30;30,90
+comp,MOSADE,MOSaDE,"MOSaDE (learning period 50), survival scheme of GDE3",repeated-run experiment,,comparison;repair,2;5;13,30;30;30,90
+comp,MOSHADE,MO-SHADE,"canonical multi-objective SHADE (H = 100), survival scheme of GDE3",repeated-run experiment,,comparison;repair,2;5;13,30;30;30,90
+comp,SMSEMOA,SMS-EMOA,"SMS-EMOA (steady state, SBX and polynomial mutation)",repeated-run experiment,,comparison,2;5;13,30;30;30,90
+comp,SPEA2,SPEA2,"SPEA2 (archive 500, SBX and polynomial mutation)",repeated-run experiment,,comparison,2;5;13,30;30;30,90
+fat,FAT_ctpb_dither_clip_M1,"current-to-pbest/1, dithered, clipping","DE cell: current-to-pbest/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_ctpb_dither_mid_M1,"current-to-pbest/1, dithered, midpoint","DE cell: current-to-pbest/1, F ~ U(0.3, 1.6), Cr = 0.85, midpoint, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_ctpb_fixed_clip_M1,"current-to-pbest/1, fixed, clipping","DE cell: current-to-pbest/1, fixed F = 0.5, Cr = 0.9, clipping, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_ctpb_fixed_mid_M1,"current-to-pbest/1, fixed, midpoint","DE cell: current-to-pbest/1, fixed F = 0.5, Cr = 0.9, midpoint, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_ctpb_shade_clip_M1,"current-to-pbest/1, memory, clipping","DE cell: current-to-pbest/1, SHADE memory (H = 167, c = 0.1), clipping, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_rand1_dither_mid_M1,"rand/1, dithered, midpoint","DE cell: rand/1, F ~ U(0.3, 1.6), Cr = 0.85, midpoint, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_rand1_fixed_clip_M1,"rand/1, fixed, clipping","DE cell: rand/1, fixed F = 0.5, Cr = 0.9, clipping, M = 1 (equivalent to GDE3)",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_rand1_fixed_mid_M1,"rand/1, fixed, midpoint","DE cell: rand/1, fixed F = 0.5, Cr = 0.9, midpoint, M = 1",repeated-run experiment,,factorial;controls,2;5;13,30;30;30,90
+fat,FAT_rand1_shade_clip_M1,"rand/1, memory, clipping","DE cell: rand/1, SHADE memory (H = 167, c = 0.1), clipping, M = 1",repeated-run experiment,,factorial,2;5;13,30;30;30,90
+fat,FAT_rand1_shade_mid_M1,"rand/1, memory, midpoint","DE cell: rand/1, SHADE memory (H = 167, c = 0.1), midpoint, M = 1",repeated-run experiment,,factorial;controls,2;5;13,30;30;30,90
+rep,REP_LAM_MCSHADE_M4,"MO-MC-SHADE, R0 Lamarckian","MO-MC-SHADE with repair R0, Lamarckian",repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_LAM_NSGA2,"NSGA-II, R0 Lamarckian","NSGA-II with repair R0, Lamarckian",repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RG_MCSHADE_M4,"MO-MC-SHADE, RG (least-loss removal)",MO-MC-SHADE with repair RG (least-loss removal),repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RG_NSGA2,"NSGA-II, RG",NSGA-II with repair RG (least-loss removal),repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RR_MCSHADE_M4,"MO-MC-SHADE, RR (random)",MO-MC-SHADE with repair RR (random),repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RR_NSGA2,"NSGA-II, RR",NSGA-II with repair RR (random),repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RW_MCSHADE_M4,"MO-MC-SHADE, RW (random weights)",MO-MC-SHADE with repair RW (random weight per evaluation),repeated-run experiment,,repair,2;5,30;30,60
+rep,REP_RW_NSGA2,"NSGA-II, RW",NSGA-II with repair RW (random weight per evaluation),repeated-run experiment,,repair,2;5,30;30,60
+enc,ENC_perm_MCDE_M4,"MO-MCDE, permuted labels",MO-MCDE with supplier labels randomly permuted per input,repeated-run experiment,,encoding,5;13,30;30,60
+enc,ENC_perm_MCSHADE_M4,"MO-MC-SHADE, permuted labels",MO-MC-SHADE with supplier labels randomly permuted per input,repeated-run experiment,,encoding,5;13,30;30,60
+enc,ENC_perm_NSGA2,"NSGA-II, permuted labels",NSGA-II with supplier labels randomly permuted per input,repeated-run experiment,,encoding,5;13,30;30,60
+enc,ENC_sort_MCDE_M4,"MO-MCDE, cost-sorted labels",MO-MCDE with supplier labels sorted by cost per input,repeated-run experiment,,encoding,5;13,30;30,60
+enc,ENC_sort_MCSHADE_M4,"MO-MC-SHADE, cost-sorted labels",MO-MC-SHADE with supplier labels sorted by cost per input,repeated-run experiment,,encoding,5;13,30;30,60
+enc,ENC_sort_NSGA2,"NSGA-II, cost-sorted labels",NSGA-II with supplier labels sorted by cost per input,repeated-run experiment,,encoding,5;13,30;30,60
+diag,FAT_ctpb_shade_mid_M4,MO-MC-SHADE,"DE cell: current-to-pbest/1, SHADE memory (H = 167, c = 0.1), midpoint, M = 4",repetition of est with diagnostics,est:MO_MCSHADE,,2;5;13,30;30;30,90
+diag,FAT_rand1_dither_clip_M4,MO-MCDE,"DE cell: rand/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping, M = 4",repetition of est with diagnostics,est:MO_MCDE,,2;5;13,30;30;30,90
+diag,MOEAD_AV,MOEA/D,"MOEA/D (labeled MOEA/D-AV in the first version; a standard MOEA/D, see ERRATA.md)",repetition of est with diagnostics,est:MOEAD_AV,,2;5;13,30;30;30,90
+diag,NSGA2,NSGA-II,"NSGA-II, settings of the first version",repetition of est with diagnostics,est:NSGA2,,2;5;13,30;30;30,90
+extra,MC_MOPSO_C,MC-MOPSO M=4,"multi-child MOPSO, M = 4, on the corrected MOPSO",repeated-run experiment,,multichild,2;5;13,30;30;30,90
+extra,MOEAD_SBX,"MOEA/D, original settings",MOEA/D with the neighborhood and operators of Zhang and Li (2007),repeated-run experiment,,settings,2;5;13,30;30;30,90
+extra,MOPSO_STD,"MOPSO, original settings",MOPSO with the settings of Coello et al. (2004),repeated-run experiment,,settings,2;5;13,30;30;30,90
+extra,NSGA2_SBX,"NSGA-II, original settings",NSGA-II with the operators of Deb et al. (2002),repeated-run experiment,,settings,2;5;13,30;30;30,90
+fatdiag,FAT_ctpb_shade_mid_M1,MO-MC-SHADE M=1,"DE cell: current-to-pbest/1, SHADE memory (H = 167, c = 0.1), midpoint, M = 1",repetition of abl with diagnostics,abl:MO_MCSHADE_M1,,2;5;13,30;30;30,90
+fatdiag,FAT_rand1_dither_clip_M1,MO-MCDE M=1,"DE cell: rand/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping, M = 1",repetition of abl with diagnostics,abl:MO_MCDE_M1,,2;5;13,30;30;30,90
+cong,FAT_ctpb_shade0_mid_M1,"current-to-pbest/1, frozen memory","DE cell: current-to-pbest/1, SHADE memory frozen (c = 0), midpoint, M = 1",repeated-run experiment,,controls,2;5;13,30;30;30,90
+cong,FAT_rand1_fixed05_mid_M1,"rand/1, F = 0.5, Cr = 0.5","DE cell: rand/1, fixed F = Cr = 0.5, midpoint, M = 1",repeated-run experiment,,controls,2;5;13,30;30;30,90
+cong,FAT_rand1_shade0_mid_M1,"rand/1, frozen memory","DE cell: rand/1, SHADE memory frozen (c = 0), midpoint, M = 1",repeated-run experiment,,controls,2;5;13,30;30;30,90
+repx,REP_RW_MOSADE,"MOSaDE, RW",MOSaDE with repair RW (random weight per evaluation),repeated-run experiment,,repair,2;5,30;30,60
+repx,REP_RW_MOSHADE,"MO-SHADE, RW",MO-SHADE with repair RW (random weight per evaluation),repeated-run experiment,,repair,2;5,30;30,60
+timing_session1,FAT_ctpb_shade_mid_M4,MO-MC-SHADE,"DE cell: current-to-pbest/1, SHADE memory (H = 167, c = 0.1), midpoint, M = 4","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,FAT_rand1_dither_clip_M4,MO-MCDE,"DE cell: rand/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping, M = 4","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,FAT_rand1_fixed_clip_M1,GDE3,"DE cell: rand/1, fixed F = 0.5, Cr = 0.9, clipping, M = 1 (equivalent to GDE3)","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,MOEADDE,MOEA/D-DE,"MOEA/D-DE (T = 20, delta = 0.9, nr = 2, F = 0.5, CR = 1.0)","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,MOEAD_AV,MOEA/D,"MOEA/D (labeled MOEA/D-AV in the first version; a standard MOEA/D, see ERRATA.md)","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,MOPSO_C,MOPSO,"MOPSO with adaptive grid, corrected repository, 1,500 iterations","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,MOSADE,MOSaDE,"MOSaDE (learning period 50), survival scheme of GDE3","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,MOSHADE,MO-SHADE,"canonical multi-objective SHADE (H = 100), survival scheme of GDE3","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,NSGA2,NSGA-II,"NSGA-II, settings of the first version","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,SMSEMOA,SMS-EMOA,"SMS-EMOA (steady state, SBX and polynomial mutation)","timing, session 1",,,2;5;13,5;5;5,15
+timing_session1,SPEA2,SPEA2,"SPEA2 (archive 500, SBX and polynomial mutation)","timing, session 1",,,2;5;13,5;5;5,15
+timing_session2,FAT_ctpb_shade_mid_M4,MO-MC-SHADE,"DE cell: current-to-pbest/1, SHADE memory (H = 167, c = 0.1), midpoint, M = 4","timing, session 2",,,5;13,5;5,10
+timing_session2,FAT_rand1_dither_clip_M4,MO-MCDE,"DE cell: rand/1, F ~ U(0.3, 1.6), Cr = 0.85, clipping, M = 4","timing, session 2",,,5;13,5;5,10
+timing_session2,FAT_rand1_fixed_clip_M1,GDE3,"DE cell: rand/1, fixed F = 0.5, Cr = 0.9, clipping, M = 1 (equivalent to GDE3)","timing, session 2",,,5;13,5;5,10
+timing_session2,MOEADDE,MOEA/D-DE,"MOEA/D-DE (T = 20, delta = 0.9, nr = 2, F = 0.5, CR = 1.0)","timing, session 2",,,5;13,5;5,10
+timing_session2,MOEAD_AV,MOEA/D,"MOEA/D (labeled MOEA/D-AV in the first version; a standard MOEA/D, see ERRATA.md)","timing, session 2",,,5;13,5;5,10
+timing_session2,MOPSO_C,MOPSO,"MOPSO with adaptive grid, corrected repository, 1,500 iterations","timing, session 2",,,5;13,5;5,10
+timing_session2,MOSADE,MOSaDE,"MOSaDE (learning period 50), survival scheme of GDE3","timing, session 2",,,5;13,5;5,10
+timing_session2,MOSHADE,MO-SHADE,"canonical multi-objective SHADE (H = 100), survival scheme of GDE3","timing, session 2",,,5;13,5;5,10
+timing_session2,NSGA2,NSGA-II,"NSGA-II, settings of the first version","timing, session 2",,,5;13,5;5,10
+timing_session2,SMSEMOA,SMS-EMOA,"SMS-EMOA (steady state, SBX and polynomial mutation)","timing, session 2",,,5;13,5;5,10
+timing_session2,SPEA2,SPEA2,"SPEA2 (archive 500, SBX and polynomial mutation)","timing, session 2",,,5;13,5;5,10

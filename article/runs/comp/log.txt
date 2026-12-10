@@ -1,0 +1,25 @@
+=== Revisao_R1 | grupo comp | 2026-12-08 00:27:48 ===
+6 configuracoes | K = [13 5 2] | sementes [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30]
+SPEA2, SMSEMOA, MOEADDE, MOSADE, MOSHADE, MOPSO_C
+Auto-teste (dominancia, ranks, crowding em struct e em matriz): OK.
+Auto-teste ApplyK_R0 = original: OK (24000 vetores).
+Pool com 11 workers.
+==> K=13 SPEA2                      30 sementes ... 620 s | med N=500 | NFE 1000500-1000500 | ETA 2.9 h
+==> K=13 SMSEMOA                    30 sementes ... 725 s | med N=500 | NFE 1000500-1000500 | ETA 3.0 h
+==> K=13 MOEADDE                    30 sementes ... 393 s | med N=187 | NFE 1000500-1000500 | ETA 2.4 h
+==> K=13 MOSADE                     30 sementes ... 314 s | med N=500 | NFE 1000500-1000500 | ETA 2.0 h
+==> K=13 MOSHADE                    30 sementes ... 295 s | med N=500 | NFE 1000500-1000500 | ETA 1.7 h
+==> K=13 MOPSO_C                    30 sementes ... 436 s | med N=92 | NFE 999953-1001407 | ETA 1.5 h
+==> K= 5 SPEA2                      30 sementes ... 4213 s | med N=500 | NFE 1000500-1000500 | ETA 3.1 h
+==> K= 5 SMSEMOA                    30 sementes ... 1223 s | med N=500 | NFE 1000500-1000500 | ETA 2.9 h
+==> K= 5 MOEADDE                    30 sementes ... 985 s | med N=52 | NFE 1000500-1000500 | ETA 2.6 h
+==> K= 5 MOSADE                     30 sementes ... 855 s | med N=176 | NFE 1000500-1000500 | ETA 2.2 h
+==> K= 5 MOSHADE                    30 sementes ... 829 s | med N=162 | NFE 1000500-1000500 | ETA 1.9 h
+==> K= 5 MOPSO_C                    30 sementes ... 1059 s | med N=36 | NFE 999924-1001246 | ETA 1.7 h
+==> K= 2 SPEA2                      30 sementes ... 19103 s | med N=500 | NFE 1000500-1000500 | ETA 3.3 h
+==> K= 2 SMSEMOA                    30 sementes ... 1577 s | med N=500 | NFE 1000500-1000500 | ETA 2.6 h
+==> K= 2 MOEADDE                    30 sementes ... 1060 s | med N=25 | NFE 1000500-1000500 | ETA 1.9 h
+==> K= 2 MOSADE                     30 sementes ... 1193 s | med N=50 | NFE 1000500-1000500 | ETA 1.2 h
+==> K= 2 MOSHADE                    30 sementes ... 1201 s | med N=42 | NFE 1000500-1000500 | ETA 0.6 h
+==> K= 2 MOPSO_C                    30 sementes ... 1640 s | med N=19 | NFE 999904-1001085 | ETA 0.0 h
+=== CONCLUIDO 2026-12-08 10:56:52 ===

@@ -1,0 +1,62 @@
+{
+  "2": {
+    "pontos_exatos": 62,
+    "suportados": 12,
+    "hv_suportados": 0.9986042987182423
+  },
+  "3": {
+    "pontos_exatos": 182,
+    "suportados": 16,
+    "hv_suportados": 0.9995256043732349
+  },
+  "4": {
+    "pontos_exatos": 254,
+    "suportados": 20,
+    "hv_suportados": 0.9990122421003245
+  },
+  "5": {
+    "pontos_exatos": 303,
+    "suportados": 25,
+    "hv_suportados": 0.9995792902519149
+  },
+  "6": {
+    "pontos_exatos": 494,
+    "suportados": 26,
+    "hv_suportados": 0.9989851216052837
+  },
+  "7": {
+    "pontos_exatos": 697,
+    "suportados": 32,
+    "hv_suportados": 0.9999298056376394
+  },
+  "8": {
+    "pontos_exatos": 781,
+    "suportados": 36,
+    "hv_suportados": 0.9993616869279424
+  },
+  "9": {
+    "pontos_exatos": 814,
+    "suportados": 38,
+    "hv_suportados": 0.9998259467990946
+  },
+  "10": {
+    "pontos_exatos": 918,
+    "suportados": 39,
+    "hv_suportados": 0.9998312539322324
+  },
+  "11": {
+    "pontos_exatos": 1159,
+    "suportados": 43,
+    "hv_suportados": 0.9998485342043759
+  },
+  "12": {
+    "pontos_exatos": 1431,
+    "suportados": 44,
+    "hv_suportados": 0.9998483541690437
+  },
+  "13": {
+    "pontos_exatos": 1918,
+    "suportados": 43,
+    "hv_suportados": 0.9998500549895059
+  }
+}

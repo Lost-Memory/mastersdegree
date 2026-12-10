@@ -1,0 +1,6 @@
+article/** -text
+results/estatistica_out/*.mat binary
+results/ablacao_out/** -text
+results/mosmac_5000/** -text
+results/Fronteira_Pareto_MOSMAC_*_5000.csv -text
+results/Fronteira_Pareto_MOSMAC_base5000.csv -text

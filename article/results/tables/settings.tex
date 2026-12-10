@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{First-version settings versus the settings of the original papers}}
+\label{tab:settings}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{$K = 2$} & \multicolumn{2}{c}{$K = 5$} & \multicolumn{2}{c}{$K = 13$}\\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Contrast & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$\\
+\midrule
+NSGA-II: first version $\to$ original settings & \textbf{+2.87 (0.90)} & \textbf{\textminus{}1.60 (0.91)} & \textbf{+13.30 (0.78)} & \textbf{\textminus{}4.26 (0.80)} & \textbf{+15.06 (0.82)} & \textbf{\textminus{}4.19 (0.82)}\\
+MOEA/D: first version $\to$ original settings & \textbf{+0.57 (0.62)} & \textbf{\textminus{}0.34 (0.59)} & +7.34 (0.60) & \textminus{}4.50 (0.58) & +0.45 (0.52) & \textminus{}0.49 (0.52)\\
+MOPSO: first version $\to$ original settings & \textbf{\textminus{}0.83 (0.27)} & \textbf{+0.96 (0.25)} & \textbf{\textminus{}11.12 (0.18)} & +2.74 (0.35) & \textbf{\textminus{}28.43 (0.02)} & \textbf{+10.57 (0.02)}\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Difference between the medians of the modified and the reference configuration, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the modified configuration in parentheses. Bold: significant after Holm correction within the family (two-sided paired Wilcoxon test, $\alpha = 0.05$). First version: uniform crossover and one-component resampling (NSGA-II and MOEA/D), 7 grid divisions and damped inertia (MOPSO); original settings: SBX and polynomial mutation (NSGA-II and MOEA/D), 30 grid divisions and $w = 0.4$ (MOPSO), with real positions rounded at evaluation.}
+\end{table*}

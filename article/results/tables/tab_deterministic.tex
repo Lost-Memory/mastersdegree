@@ -1,0 +1,23 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Deterministic baselines and MO-SMAC-PE (single runs)}}
+\label{tab:deterministic}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrcccrrcccr}
+\toprule
+ & \multicolumn{5}{c}{$K = 13$} & \multicolumn{5}{c}{$K = 5$}\\
+\cmidrule(lr){2-6} \cmidrule(lr){7-11}
+Method & $N$ & HV & IGD$^{+}$ & Purity & Time (s) & $N$ & HV & IGD$^{+}$ & Purity & Time (s)\\
+\midrule
+Weighted-sum MILP & 24 & 0.9927 & 1.98 & 95.8\% & 10.0 & 8 & 0.9272 & 36.77 & 87.5\% & 4.8\\
+AHP-type rule & 22 & 0.9888 & 14.24 & 18.2\% & 0.1 & 6 & 0.7743 & 157.92 & 0.0\% & 0.5\\
+PROMETHEE-type rule & 31 & 0.9371 & 126.80 & 3.2\% & 0.3 & 5 & 0.6765 & 245.82 & 0.0\% & 1.1\\
+ELECTRE-type rule & 41 & 0.9619 & 49.57 & 12.2\% & 0.1 & 8 & 0.7066 & 244.58 & 0.0\% & 0.6\\
+Lexicographic local search & 1 & 0.9262 & 31.82 & 0.0\% & 10.5 & -- & -- & -- & -- & --\\
+MO-SMAC-PE & 20 & 0.9656 & 11.44 & 0.0\% & 74,251 & 21 & 0.9313 & 32.23 & 0.0\% & 74,164\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize $N$: distinct nondominated points returned. IGD$^{+}$ $\times 10^{3}$. Purity: fraction of the returned points that belong to the exact front. Time: wall-clock time of the run.}
+\end{table*}

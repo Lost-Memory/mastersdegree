@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Descriptive indicators of the eleven algorithms (medians over 30 runs)}}
+\label{tab:descriptive}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{$K = 2$} & \multicolumn{4}{c}{$K = 5$} & \multicolumn{4}{c}{$K = 13$}\\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13}
+Algorithm & $|A|$ & GD & Purity & Coverage & $|A|$ & GD & Purity & Coverage & $|A|$ & GD & Purity & Coverage\\
+\midrule
+MO-MC-SHADE & 37 & 12.30 & 73.6\% & 43.5\% & 86 & 4.90 & 21.0\% & 5.8\% & 236 & 0.49 & 0.2\% & 0.0\%\\
+MO-MCDE & 17 & 11.09 & 48.7\% & 12.9\% & 32 & 10.82 & 0.0\% & 0.0\% & 45 & 2.01 & 0.0\% & 0.0\%\\
+GDE3 & 28 & 9.22 & 62.5\% & 27.4\% & 28 & 13.83 & 0.0\% & 0.0\% & 42 & 2.92 & 0.0\% & 0.0\%\\
+MO-SHADE & 42 & 11.13 & 76.1\% & 50.0\% & 162 & 2.71 & 46.5\% & 24.1\% & 500 & 0.27 & 71.1\% & 18.5\%\\
+MOSaDE & 50 & 9.27 & 81.6\% & 66.1\% & 176 & 1.86 & 58.0\% & 34.0\% & 500 & 0.38 & 50.0\% & 13.0\%\\
+MOEA/D-DE & 25 & 13.54 & 72.6\% & 27.4\% & 52 & 11.17 & 0.0\% & 0.0\% & 187 & 3.13 & 0.0\% & 0.0\%\\
+MOEA/D & 22 & 22.11 & 65.2\% & 24.2\% & 81 & 13.51 & 23.5\% & 6.3\% & 426 & 4.94 & 0.0\% & 0.0\%\\
+NSGA-II & 28 & 17.42 & 41.6\% & 20.2\% & 136 & 6.98 & 10.8\% & 4.5\% & 368 & 3.06 & 0.0\% & 0.0\%\\
+SPEA2 & 39 & 17.08 & 63.4\% & 37.9\% & 138 & 5.22 & 15.7\% & 6.8\% & 500 & 0.86 & 9.9\% & 2.6\%\\
+SMS-EMOA & 22 & 25.09 & 19.4\% & 6.5\% & 98 & 6.69 & 2.2\% & 0.7\% & 500 & 0.81 & 16.9\% & 4.3\%\\
+MOPSO & 18 & 18.81 & 39.8\% & 11.3\% & 36 & 23.32 & 0.0\% & 0.0\% & 92 & 11.55 & 0.0\% & 0.0\%\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize $|A|$: distinct nondominated points returned. GD $\times 10^{3}$. Purity: fraction of the returned points that belong to the exact front; coverage: fraction of the exact front that is returned.}
+\end{table*}

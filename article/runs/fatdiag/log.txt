@@ -1,0 +1,14 @@
+=== Revisao_R1 | grupo fat | 2026-12-09 09:40:03 ===
+2 configuracoes | K = [13 5 2] | sementes [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30]
+FAT_rand1_dither_clip_M1, FAT_ctpb_shade_mid_M1
+Instrumentacao da avaliacao: true
+Auto-teste (dominancia, ranks, crowding em struct e em matriz): OK.
+Auto-teste ApplyK_R0 = original: OK (24000 vetores).
+Pool com 11 workers.
+==> K=13 FAT_rand1_dither_clip_M1   30 sementes ... 332 s | med N=51 | NFE 1000500-1000500 | ETA 0.5 h
+==> K=13 FAT_ctpb_shade_mid_M1      30 sementes ... 453 s | med N=500 | NFE 1000500-1000500 | ETA 0.4 h
+==> K= 5 FAT_rand1_dither_clip_M1   30 sementes ... 651 s | med N=37 | NFE 1000500-1000500 | ETA 0.4 h
+==> K= 5 FAT_ctpb_shade_mid_M1      30 sementes ... 878 s | med N=118 | NFE 1000500-1000500 | ETA 0.3 h
+==> K= 2 FAT_rand1_dither_clip_M1   30 sementes ... 820 s | med N=24 | NFE 1000500-1000500 | ETA 0.2 h
+==> K= 2 FAT_ctpb_shade_mid_M1      30 sementes ... 1479 s | med N=40 | NFE 1000500-1000500 | ETA 0.0 h
+=== CONCLUIDO 2026-12-09 10:57:02 ===

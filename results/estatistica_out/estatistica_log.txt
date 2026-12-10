@@ -22,4 +22,4 @@ Pool com 12 workers.
 ==> K=13  MOPSO        rodando 30 sementes ... 375 s | mediana N_nd = 110 | ETA restante ~ 0.0 h
 CSV consolidado: 15 checkpoints, 98939 linhas -> estatistica_resultados.csv
 
-=== CONCLUIDO === resultados em: C:\Users\engmc\dissertacao_runs\estatistica_out
+=== CONCLUIDO === resultados em: <local>\dissertacao_runs\estatistica_out

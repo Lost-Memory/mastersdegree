@@ -1,0 +1,37 @@
+=== Revisao_R1 | grupo fat | 2026-12-08 10:57:07 ===
+10 configuracoes | K = [13 5 2] | sementes [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30]
+FAT_rand1_fixed_clip_M1, FAT_rand1_fixed_mid_M1, FAT_rand1_dither_mid_M1, FAT_rand1_shade_clip_M1, FAT_rand1_shade_mid_M1, FAT_ctpb_fixed_clip_M1, FAT_ctpb_fixed_mid_M1, FAT_ctpb_dither_clip_M1, FAT_ctpb_dither_mid_M1, FAT_ctpb_shade_clip_M1
+Auto-teste (dominancia, ranks, crowding em struct e em matriz): OK.
+Auto-teste ApplyK_R0 = original: OK (24000 vetores).
+Pool com 11 workers.
+==> K=13 FAT_rand1_fixed_clip_M1    30 sementes ... 636 s | med N=42 | NFE 1000500-1000500 | ETA 5.1 h
+==> K=13 FAT_rand1_fixed_mid_M1     30 sementes ... 519 s | med N=29 | NFE 1000500-1000500 | ETA 4.5 h
+==> K=13 FAT_rand1_dither_mid_M1    30 sementes ... 504 s | med N=27 | NFE 1000500-1000500 | ETA 4.2 h
+==> K=13 FAT_rand1_shade_clip_M1    30 sementes ... 649 s | med N=500 | NFE 1000500-1000500 | ETA 4.2 h
+==> K=13 FAT_rand1_shade_mid_M1     30 sementes ... 638 s | med N=500 | NFE 1000500-1000500 | ETA 4.1 h
+==> K=13 FAT_ctpb_fixed_clip_M1     30 sementes ... 572 s | med N=50 | NFE 1000500-1000500 | ETA 3.9 h
+==> K=13 FAT_ctpb_fixed_mid_M1      30 sementes ... 585 s | med N=45 | NFE 1000500-1000500 | ETA 3.7 h
+==> K=13 FAT_ctpb_dither_clip_M1    30 sementes ... 467 s | med N=31 | NFE 1000500-1000500 | ETA 3.5 h
+==> K=13 FAT_ctpb_dither_mid_M1     30 sementes ... 532 s | med N=29 | NFE 1000500-1000500 | ETA 3.3 h
+==> K=13 FAT_ctpb_shade_clip_M1     30 sementes ... 702 s | med N=500 | NFE 1000500-1000500 | ETA 3.2 h
+==> K= 5 FAT_rand1_fixed_clip_M1    30 sementes ... 811 s | med N=26 | NFE 1000500-1000500 | ETA 3.2 h
+==> K= 5 FAT_rand1_fixed_mid_M1     30 sementes ... 881 s | med N=36 | NFE 1000500-1000500 | ETA 3.1 h
+==> K= 5 FAT_rand1_dither_mid_M1    30 sementes ... 960 s | med N=37 | NFE 1000500-1000500 | ETA 3.1 h
+==> K= 5 FAT_rand1_shade_clip_M1    30 sementes ... 1139 s | med N=136 | NFE 1000500-1000500 | ETA 3.0 h
+==> K= 5 FAT_rand1_shade_mid_M1     30 sementes ... 1410 s | med N=148 | NFE 1000500-1000500 | ETA 3.1 h
+==> K= 5 FAT_ctpb_fixed_clip_M1     30 sementes ... 1123 s | med N=25 | NFE 1000500-1000500 | ETA 2.9 h
+==> K= 5 FAT_ctpb_fixed_mid_M1      30 sementes ... 1390 s | med N=31 | NFE 1000500-1000500 | ETA 2.9 h
+==> K= 5 FAT_ctpb_dither_clip_M1    30 sementes ... 1137 s | med N=23 | NFE 1000500-1000500 | ETA 2.7 h
+==> K= 5 FAT_ctpb_dither_mid_M1     30 sementes ... 1426 s | med N=26 | NFE 1000500-1000500 | ETA 2.6 h
+==> K= 5 FAT_ctpb_shade_clip_M1     30 sementes ... 1366 s | med N=113 | NFE 1000500-1000500 | ETA 2.4 h
+==> K= 2 FAT_rand1_fixed_clip_M1    30 sementes ... 1208 s | med N=28 | NFE 1000500-1000500 | ETA 2.2 h
+==> K= 2 FAT_rand1_fixed_mid_M1     30 sementes ... 1493 s | med N=30 | NFE 1000500-1000500 | ETA 2.0 h
+==> K= 2 FAT_rand1_dither_mid_M1    30 sementes ... 1393 s | med N=32 | NFE 1000500-1000500 | ETA 1.8 h
+==> K= 2 FAT_rand1_shade_clip_M1    30 sementes ... 1138 s | med N=41 | NFE 1000500-1000500 | ETA 1.6 h
+==> K= 2 FAT_rand1_shade_mid_M1     30 sementes ... 2441 s | med N=46 | NFE 1000500-1000500 | ETA 1.4 h
+==> K= 2 FAT_ctpb_fixed_clip_M1     30 sementes ... 825 s | med N=30 | NFE 1000500-1000500 | ETA 1.1 h
+==> K= 2 FAT_ctpb_fixed_mid_M1      30 sementes ... 959 s | med N=30 | NFE 1000500-1000500 | ETA 0.8 h
+==> K= 2 FAT_ctpb_dither_clip_M1    30 sementes ... 775 s | med N=26 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 2 FAT_ctpb_dither_mid_M1     30 sementes ... 1001 s | med N=30 | NFE 1000500-1000500 | ETA 0.3 h
+==> K= 2 FAT_ctpb_shade_clip_M1     30 sementes ... 1292 s | med N=40 | NFE 1000500-1000500 | ETA 0.0 h
+=== CONCLUIDO 2026-12-08 19:17:02 ===

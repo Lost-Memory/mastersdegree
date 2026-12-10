@@ -1,0 +1,43 @@
+=== Revisao_R1 | grupo tempo | 2026-12-09 13:48:56 ===
+11 configuracoes | K = [13 5 2] | sementes [1 2 3 4 5]
+FAT_ctpb_shade_mid_M4, FAT_rand1_dither_clip_M4, FAT_rand1_fixed_clip_M1, SPEA2, SMSEMOA, MOEADDE, MOSADE, MOSHADE, MOPSO_C, NSGA2, MOEAD_AV
+Instrumentacao da avaliacao: false
+Auto-teste (dominancia, ranks, crowding em struct e em matriz): OK.
+Auto-teste ApplyK_R0 = original: OK (24000 vetores).
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 5).
+Pool com 5 workers.
+==> K=13 FAT_ctpb_shade_mid_M4      5 sementes ... 92 s | med N=230 | NFE 1000500-1000500 | ETA 0.8 h
+==> K=13 FAT_rand1_dither_clip_M4   5 sementes ... 83 s | med N=47 | NFE 1000500-1000500 | ETA 0.8 h
+==> K=13 FAT_rand1_fixed_clip_M1    5 sementes ... 109 s | med N=37 | NFE 1000500-1000500 | ETA 0.8 h
+==> K=13 SPEA2                      5 sementes ... 99 s | med N=500 | NFE 1000500-1000500 | ETA 0.8 h
+==> K=13 SMSEMOA                    5 sementes ... 136 s | med N=500 | NFE 1000500-1000500 | ETA 0.8 h
+==> K=13 MOEADDE                    5 sementes ... 53 s | med N=165 | NFE 1000500-1000500 | ETA 0.7 h
+==> K=13 MOSADE                     5 sementes ... 40 s | med N=500 | NFE 1000500-1000500 | ETA 0.6 h
+==> K=13 MOSHADE                    5 sementes ... 40 s | med N=500 | NFE 1000500-1000500 | ETA 0.6 h
+==> K=13 MOPSO_C                    5 sementes ... 77 s | med N=82 | NFE 1000251-1001407 | ETA 0.5 h
+==> K=13 NSGA2                      5 sementes ... 83 s | med N=500 | NFE 1000500-1000500 | ETA 0.5 h
+==> K=13 MOEAD_AV                   5 sementes ... 64 s | med N=448 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 5 FAT_ctpb_shade_mid_M4      5 sementes ... 118 s | med N=84 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 5 FAT_rand1_dither_clip_M4   5 sementes ... 116 s | med N=30 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 5 FAT_rand1_fixed_clip_M1    5 sementes ... 230 s | med N=23 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 5 SPEA2                      5 sementes ... 839 s | med N=500 | NFE 1000500-1000500 | ETA 0.7 h
+==> K= 5 SMSEMOA                    5 sementes ... 200 s | med N=500 | NFE 1000500-1000500 | ETA 0.7 h
+==> K= 5 MOEADDE                    5 sementes ... 155 s | med N=40 | NFE 1000500-1000500 | ETA 0.7 h
+==> K= 5 MOSADE                     5 sementes ... 98 s | med N=176 | NFE 1000500-1000500 | ETA 0.6 h
+==> K= 5 MOSHADE                    5 sementes ... 143 s | med N=167 | NFE 1000500-1000500 | ETA 0.6 h
+==> K= 5 MOPSO_C                    5 sementes ... 185 s | med N=31 | NFE 999924-1000840 | ETA 0.5 h
+==> K= 5 NSGA2                      5 sementes ... 174 s | med N=500 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 5 MOEAD_AV                   5 sementes ... 119 s | med N=81 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 2 FAT_ctpb_shade_mid_M4      5 sementes ... 150 s | med N=37 | NFE 1000500-1000500 | ETA 0.4 h
+==> K= 2 FAT_rand1_dither_clip_M4   5 sementes ... 90 s | med N=18 | NFE 1000500-1000500 | ETA 0.4 h
+==> K= 2 FAT_rand1_fixed_clip_M1    5 sementes ... 125 s | med N=26 | NFE 1000500-1000500 | ETA 0.3 h
+==> K= 2 SPEA2                      5 sementes ... 2530 s | med N=500 | NFE 1000500-1000500 | ETA 0.5 h
+==> K= 2 SMSEMOA                    5 sementes ... 173 s | med N=500 | NFE 1000500-1000500 | ETA 0.4 h
+==> K= 2 MOEADDE                    5 sementes ... 146 s | med N=25 | NFE 1000500-1000500 | ETA 0.3 h
+==> K= 2 MOSADE                     5 sementes ... 124 s | med N=52 | NFE 1000500-1000500 | ETA 0.3 h
+==> K= 2 MOSHADE                    5 sementes ... 158 s | med N=44 | NFE 1000500-1000500 | ETA 0.2 h
+==> K= 2 MOPSO_C                    5 sementes ... 181 s | med N=20 | NFE 1000313-1001085 | ETA 0.1 h
+==> K= 2 NSGA2                      5 sementes ... 156 s | med N=500 | NFE 1000500-1000500 | ETA 0.1 h
+==> K= 2 MOEAD_AV                   5 sementes ... 155 s | med N=22 | NFE 1000500-1000500 | ETA 0.0 h
+=== CONCLUIDO 2026-12-09 15:50:38 ===

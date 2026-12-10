@@ -1,0 +1,233 @@
+{
+ "instancia": "real_primeiros20_ins1a10",
+ "n": 10,
+ "F": 20,
+ "Kmax": 10,
+ "metodos": [
+  "npc",
+  "dmin"
+ ],
+ "por_K": {
+  "1": {
+   "est_npc": {
+    "subconjuntos": 20,
+    "pulados_lote": 0,
+    "pulados": 18,
+    "avaliados": 2,
+    "pesos": 13,
+    "seg": 0.0
+   },
+   "pontos_livre_com_d_le_K": 0,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 2,
+   "pontos_dp": 2,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "2": {
+   "est_npc": {
+    "subconjuntos": 190,
+    "pulados_lote": 75,
+    "pulados": 98,
+    "avaliados": 17,
+    "pesos": 4,
+    "seg": 0.65
+   },
+   "pontos_livre_com_d_le_K": 0,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 72,
+   "pontos_dp": 72,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "3": {
+   "est_npc": {
+    "subconjuntos": 1140,
+    "pulados_lote": 712,
+    "pulados": 394,
+    "avaliados": 34,
+    "pesos": 26,
+    "seg": 0.11
+   },
+   "pontos_livre_com_d_le_K": 0,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 171,
+   "pontos_dp": 171,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "4": {
+   "est_npc": {
+    "subconjuntos": 4845,
+    "pulados_lote": 3633,
+    "pulados": 1147,
+    "avaliados": 65,
+    "pesos": 26,
+    "seg": 0.36
+   },
+   "pontos_livre_com_d_le_K": 0,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 266,
+   "pontos_dp": 266,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "5": {
+   "est_npc": {
+    "subconjuntos": 15504,
+    "pulados_lote": 11319,
+    "pulados": 4054,
+    "avaliados": 131,
+    "pesos": 26,
+    "seg": 1.72
+   },
+   "pontos_livre_com_d_le_K": 2,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 311,
+   "pontos_dp": 311,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "6": {
+   "est_npc": {
+    "subconjuntos": 38760,
+    "pulados_lote": 26323,
+    "pulados": 11832,
+    "avaliados": 605,
+    "pesos": 25,
+    "seg": 5.44
+   },
+   "pontos_livre_com_d_le_K": 48,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 379,
+   "pontos_dp": 379,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "7": {
+   "est_npc": {
+    "subconjuntos": 77520,
+    "pulados_lote": 47413,
+    "pulados": 27259,
+    "avaliados": 2848,
+    "pesos": 24,
+    "seg": 14.8
+   },
+   "pontos_livre_com_d_le_K": 285,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 596,
+   "pontos_dp": 596,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "8": {
+   "est_npc": {
+    "subconjuntos": 125970,
+    "pulados_lote": 67257,
+    "pulados": 50528,
+    "avaliados": 8185,
+    "pesos": 25,
+    "seg": 36.75
+   },
+   "pontos_livre_com_d_le_K": 678,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 768,
+   "pontos_dp": 768,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "9": {
+   "est_npc": {
+    "subconjuntos": 167960,
+    "pulados_lote": 75372,
+    "pulados": 72444,
+    "avaliados": 20144,
+    "pesos": 21,
+    "seg": 63.15
+   },
+   "pontos_livre_com_d_le_K": 823,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "subconj_np_casco"
+   ],
+   "pontos": 824,
+   "pontos_dp": 824,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  },
+  "10": {
+   "est_npc": {
+    "subconjuntos": 184756,
+    "pulados_lote": 66712,
+    "pulados": 81978,
+    "avaliados": 36066,
+    "pesos": 20,
+    "seg": 106.74
+   },
+   "pontos_livre_com_d_le_K": 825,
+   "ref": "subconj_np_casco",
+   "metodos_ok": [
+    "livre_dmin",
+    "minkowski_livre",
+    "subconj_np_casco"
+   ],
+   "pontos": 825,
+   "pontos_dp": 825,
+   "contencao_livre_ok": true,
+   "comparado": true,
+   "igual": true
+  }
+ },
+ "divergencias_dp": [],
+ "divergencias_internas": [],
+ "problemas_linhas_dp": [],
+ "livre": {
+  "pontos": 825,
+  "K0": 10,
+  "hist_dmin": {
+   "10": 2,
+   "5": 2,
+   "6": 46,
+   "7": 237,
+   "8": 393,
+   "9": 145
+  },
+  "seg": 0.1
+ },
+ "dp_Kmax": 10,
+ "dp_seg": 32.3,
+ "dp_erro": null
+}

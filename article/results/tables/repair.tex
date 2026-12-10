@@ -1,0 +1,27 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Effect of the repair operator}}
+\label{tab:repair}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$K = 2$} & \multicolumn{2}{c}{$K = 5$}\\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Contrast & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$\\
+\midrule
+MO-MC-SHADE: R0 $\to$ RW & \textbf{+0.77 (0.94)} & \textbf{\textminus{}0.89 (0.98)} & \textminus{}1.11 (0.39) & \textminus{}0.11 (0.55)\\
+MO-MC-SHADE: R0 $\to$ RG & \textbf{\textminus{}34.44 (0.00)} & \textbf{+13.35 (0.00)} & \textbf{\textminus{}47.47 (0.00)} & \textbf{+33.92 (0.00)}\\
+MO-MC-SHADE: R0 $\to$ RR & \textbf{\textminus{}4.46 (0.01)} & \textbf{+3.19 (0.00)} & \textbf{\textminus{}33.56 (0.00)} & \textbf{+25.75 (0.00)}\\
+MO-MC-SHADE: R0, Baldwinian $\to$ Lamarckian & \textbf{+0.40 (0.89)} & \textbf{\textminus{}0.50 (0.87)} & \textbf{\textminus{}7.51 (0.01)} & \textbf{+2.76 (0.02)}\\
+NSGA-II: R0 $\to$ RW & \textbf{+3.54 (0.92)} & \textbf{\textminus{}2.28 (0.94)} & \textbf{+12.15 (0.75)} & \textbf{\textminus{}3.99 (0.75)}\\
+NSGA-II: R0 $\to$ RG & \textbf{\textminus{}47.47 (0.07)} & \textbf{+26.05 (0.07)} & \textbf{\textminus{}37.17 (0.10)} & \textbf{+29.54 (0.10)}\\
+NSGA-II: R0 $\to$ RR & +1.56 (0.58) & \textminus{}0.98 (0.65) & \textbf{\textminus{}12.14 (0.08)} & \textbf{+7.43 (0.04)}\\
+NSGA-II: R0, Baldwinian $\to$ Lamarckian & \textbf{\textminus{}61.18 (0.01)} & \textbf{+29.13 (0.01)} & \textbf{\textminus{}2.93 (0.19)} & \textbf{+1.10 (0.24)}\\
+MO-SHADE: R0 $\to$ RW & \textbf{+0.69 (1.00)} & \textbf{\textminus{}0.69 (1.00)} & \textminus{}0.20 (0.36) & +0.10 (0.41)\\
+MOSaDE: R0 $\to$ RW & \textbf{+0.55 (0.94)} & \textbf{\textminus{}0.54 (1.00)} & +0.01 (0.53) & 0.00 (0.54)\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Difference between the medians of the modified and the reference configuration, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the modified configuration in parentheses. Bold: significant after Holm correction within the family (two-sided paired Wilcoxon test, $\alpha = 0.05$). RW: random weight per evaluation; RG: removal of the supplier whose removal least increases the equal-weight sum; RR: random removal and reassignment; Lamarckian: R0 with the repaired vector written back. MO-MC-SHADE with $M = 4$.}
+\end{table*}

@@ -1,0 +1,274 @@
+{
+ "ref_K2": {
+  "dp": 62,
+  "ref": 62,
+  "so_dp": 0,
+  "so_ref": 0,
+  "identicas": true
+ },
+ "ref_K3": {
+  "dp": 182,
+  "ref": 182,
+  "so_dp": 0,
+  "so_ref": 0,
+  "identicas": true
+ },
+ "ref_K4": {
+  "dp": 254,
+  "ref": 254,
+  "so_dp": 0,
+  "so_ref": 0,
+  "identicas": true
+ },
+ "ref_K13": {
+  "dp": 1918,
+  "ref": 1918,
+  "so_dp": 0,
+  "so_ref": 0,
+  "identicas": true
+ },
+ "extremos_K2": {
+  "dp_custo_min": [
+   669060427,
+   7454196214
+  ],
+  "milp_custo_min": [
+   669060427,
+   7454196214
+  ],
+  "dp_gwp_min": [
+   2222826622,
+   2725896003
+  ],
+  "milp_gwp_min": [
+   2222826622,
+   2725896003
+  ],
+  "iguais": true
+ },
+ "extremos_K3": {
+  "dp_custo_min": [
+   656652829,
+   7600472850
+  ],
+  "milp_custo_min": [
+   656652829,
+   7600472850
+  ],
+  "dp_gwp_min": [
+   2122400126,
+   2668680067
+  ],
+  "milp_gwp_min": [
+   2122400126,
+   2668680067
+  ],
+  "iguais": true
+ },
+ "extremos_K4": {
+  "dp_custo_min": [
+   643833542,
+   4040881439
+  ],
+  "milp_custo_min": [
+   643833542,
+   4040881439
+  ],
+  "dp_gwp_min": [
+   3624920609,
+   2631428696
+  ],
+  "milp_gwp_min": [
+   3624920609,
+   2631428696
+  ],
+  "iguais": true
+ },
+ "extremos_K5": {
+  "dp_custo_min": [
+   639279305,
+   4725500135
+  ],
+  "milp_custo_min": [
+   639279305,
+   4725500135
+  ],
+  "dp_gwp_min": [
+   2126889984,
+   2619543159
+  ],
+  "milp_gwp_min": [
+   2126889984,
+   2619543159
+  ],
+  "iguais": true
+ },
+ "extremos_K6": {
+  "dp_custo_min": [
+   636657279,
+   4725585205
+  ],
+  "milp_custo_min": [
+   636657279,
+   4725585205
+  ],
+  "dp_gwp_min": [
+   2178173798,
+   2611206163
+  ],
+  "milp_gwp_min": [
+   2178173798,
+   2611206163
+  ],
+  "iguais": true
+ },
+ "extremos_K7": {
+  "dp_custo_min": [
+   635953034,
+   27422551915
+  ],
+  "milp_custo_min": [
+   635953034,
+   27422551915
+  ],
+  "dp_gwp_min": [
+   2178155690,
+   2606482354
+  ],
+  "milp_gwp_min": [
+   2178155690,
+   2606482354
+  ],
+  "iguais": true
+ },
+ "extremos_K8": {
+  "dp_custo_min": [
+   635577505,
+   4832531834
+  ],
+  "milp_custo_min": [
+   635577505,
+   4832531834
+  ],
+  "dp_gwp_min": [
+   2181966597,
+   2601850732
+  ],
+  "milp_gwp_min": [
+   2181966597,
+   2601850732
+  ],
+  "iguais": true
+ },
+ "extremos_K9": {
+  "dp_custo_min": [
+   635470004,
+   4762212966
+  ],
+  "milp_custo_min": [
+   635470004,
+   4762212966
+  ],
+  "dp_gwp_min": [
+   7162254377,
+   2598001703
+  ],
+  "milp_gwp_min": [
+   7162254377,
+   2598001703
+  ],
+  "iguais": true
+ },
+ "extremos_K10": {
+  "dp_custo_min": [
+   635428460,
+   4819972763
+  ],
+  "milp_custo_min": [
+   635428460,
+   4819972763
+  ],
+  "dp_gwp_min": [
+   7161921432,
+   2596385101
+  ],
+  "milp_gwp_min": [
+   7161921432,
+   2596385101
+  ],
+  "iguais": true
+ },
+ "extremos_K11": {
+  "dp_custo_min": [
+   635403999,
+   4805224227
+  ],
+  "milp_custo_min": [
+   635403999,
+   4805224227
+  ],
+  "dp_gwp_min": [
+   7162316698,
+   2595678628
+  ],
+  "milp_gwp_min": [
+   7162316698,
+   2595678628
+  ],
+  "iguais": true
+ },
+ "extremos_K12": {
+  "dp_custo_min": [
+   635390701,
+   4804369413
+  ],
+  "milp_custo_min": [
+   635390701,
+   4804369413
+  ],
+  "dp_gwp_min": [
+   7159962540,
+   2595622509
+  ],
+  "milp_gwp_min": [
+   7159962540,
+   2595622509
+  ],
+  "iguais": true
+ },
+ "extremos_K13": {
+  "dp_custo_min": [
+   635390701,
+   4799384621
+  ],
+  "milp_custo_min": [
+   635390701,
+   4799384621
+  ],
+  "dp_gwp_min": [
+   7155248892,
+   2595622509
+  ],
+  "milp_gwp_min": [
+   7155248892,
+   2595622509
+  ],
+  "iguais": true
+ },
+ "guia_K2": {
+  "pontos_guia": 55,
+  "nao_dominados_pela_frente": 0,
+  "guia_na_frente": 52
+ },
+ "guia_K5": {
+  "pontos_guia": 273,
+  "nao_dominados_pela_frente": 0,
+  "guia_na_frente": 192
+ },
+ "guia_K13": {
+  "pontos_guia": 1918,
+  "nao_dominados_pela_frente": 0,
+  "guia_na_frente": 1918
+ }
+}
+TUDO CONFERE

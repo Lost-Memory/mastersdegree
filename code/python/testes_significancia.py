@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt
 
 BASE = Path(__file__).resolve().parent
 OUTDIR = BASE / "estatistica_out"
-FIGDIR = Path(r"C:\Users\engmc\OneDrive - Fatecie\Inteligência de Informações e Dados\Inteligência\inbox\Dissertacao_Final\figuras")
+FIGDIR = BASE / "figuras"
 
 TECHS = ["MO_MCSHADE", "MO_MCDE", "NSGA2", "MOEAD_AV", "MOPSO"]
 LABEL = {"MO_MCSHADE": "MO-MC-SHADE", "MO_MCDE": "MO-MCDE", "NSGA2": "NSGA-II",

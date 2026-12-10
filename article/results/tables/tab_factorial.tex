@@ -1,0 +1,40 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Factorial design with a single child ($M = 1$): cells and main effects (30 paired runs per $K$)}}
+\label{tab:factorial}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllccccccccc}
+\toprule
+ & & & \multicolumn{3}{c}{$K = 2$} & \multicolumn{3}{c}{$K = 5$} & \multicolumn{3}{c}{$K = 13$}\\
+\cmidrule(lr){4-6} \cmidrule(lr){7-9} \cmidrule(lr){10-12}
+Mutation & $F$, $Cr$ & Bounds & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$ & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$ & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$\\
+\midrule
+rand/1 & fixed & clipping$^{a}$ & 0.9958 & 3.200 & 9.53 & 0.9667 & 12.173 & 10.20 & 0.9801 & 5.713 & 6.90\\
+rand/1 & fixed & midpoint & 0.9962 & 2.941 & 8.40 & 0.9820 & 5.044 & 6.43 & 0.9756 & 7.582 & 8.50\\
+current-to-$p$best/1 & fixed & clipping & 0.9968 & 2.295 & 7.10 & 0.9728 & 11.581 & 8.60 & 0.9781 & 9.229 & 8.23\\
+current-to-$p$best/1 & fixed & midpoint & 0.9964 & 2.898 & 8.20 & 0.9752 & 9.569 & 8.03 & 0.9762 & 8.507 & 8.33\\
+\midrule
+rand/1 & dithered & clipping$^{b}$ & 0.9944 & 4.575 & 11.73 & 0.9751 & 8.267 & 7.70 & 0.9855 & 3.772 & 5.20\\
+rand/1 & dithered & midpoint & 0.9968 & 2.195 & 6.53 & 0.9807 & 5.620 & 6.10 & 0.9738 & 8.810 & 9.63\\
+current-to-$p$best/1 & dithered & clipping & 0.9956 & 3.331 & 10.10 & 0.9655 & 14.596 & 11.30 & 0.9717 & 10.789 & 10.63\\
+current-to-$p$best/1 & dithered & midpoint & 0.9968 & 2.213 & 6.37 & 0.9735 & 10.347 & 8.90 & 0.9718 & 9.884 & 10.27\\
+\midrule
+rand/1 & memory & clipping & 0.9990 & 1.083 & 2.75 & 0.9963$^{\dagger}$ & 1.059$^{\dagger}$ & 2.83 & 0.9930$^{\dagger}$ & \textbf{0.850}$^{\dagger}$ & 2.30\\
+rand/1 & memory & midpoint & \textbf{0.9994}$^{\dagger}$ & \textbf{0.662}$^{\dagger}$ & 1.60 & \textbf{0.9967}$^{\dagger}$ & \textbf{0.981}$^{\dagger}$ & 2.43 & 0.9929$^{\dagger}$ & 0.861$^{\dagger}$ & 2.90\\
+current-to-$p$best/1 & memory & clipping & 0.9992 & 1.024 & 2.77 & 0.9948$^{\dagger}$ & 1.645$^{\dagger}$ & 3.10 & \textbf{0.9950}$^{\dagger}$ & 0.854$^{\dagger}$ & 2.50\\
+current-to-$p$best/1 & memory & midpoint$^{c}$ & 0.9987 & 1.113 & 2.92 & 0.9966$^{\dagger}$ & 1.158$^{\dagger}$ & 2.37 & 0.9935$^{\dagger}$ & 0.870$^{\dagger}$ & 2.60\\
+\midrule
+\multicolumn{3}{l}{Friedman $p$ (HV)} & \multicolumn{3}{c}{$1.5\times10^{-53}$} & \multicolumn{3}{c}{$7.8\times10^{-48}$} & \multicolumn{3}{c}{$1.5\times10^{-50}$}\\
+\midrule
+\multicolumn{3}{l}{\emph{Main effect}} & $\Delta$HV & $\Delta$IGD$^{+}$ & & $\Delta$HV & $\Delta$IGD$^{+}$ & & $\Delta$HV & $\Delta$IGD$^{+}$ &\\
+\multicolumn{3}{l}{Mutation: rand/1 $\to$ current-to-$p$best/1} & \textbf{+0.26 (0.74)} & \textbf{\textminus{}0.17 (0.75)} &  & \textbf{\textminus{}3.10 (0.14)} & \textbf{+2.03 (0.05)} &  & \textbf{\textminus{}2.86 (0.13)} & \textbf{+2.30 (0.00)} & \\
+\multicolumn{3}{l}{Parameter control: fixed $\to$ dithered} & \textbf{\textminus{}0.48 (0.16)} & \textbf{+0.37 (0.15)} &  & \textminus{}0.25 (0.47) & +0.44 (0.47) &  & \textbf{\textminus{}1.56 (0.34)} & \textbf{+1.05 (0.29)} & \\
+\multicolumn{3}{l}{Parameter control: fixed $\to$ memory} & \textbf{+2.61 (1.00)} & \textbf{\textminus{}1.73 (1.00)} &  & \textbf{+20.77 (1.00)} & \textbf{\textminus{}8.12 (1.00)} &  & \textbf{+16.79 (1.00)} & \textbf{\textminus{}6.83 (1.00)} & \\
+\multicolumn{3}{l}{Parameter control: dithered $\to$ memory} & \textbf{+2.98 (1.00)} & \textbf{\textminus{}2.02 (1.00)} &  & \textbf{+20.05 (1.00)} & \textbf{\textminus{}7.88 (1.00)} &  & \textbf{+17.59 (1.00)} & \textbf{\textminus{}7.32 (1.00)} & \\
+\multicolumn{3}{l}{Bound handling: clipping $\to$ midpoint} & \textbf{+0.84 (0.96)} & \textbf{\textminus{}0.61 (0.98)} &  & \textbf{+5.20 (0.97)} & \textbf{\textminus{}2.67 (0.97)} &  & \textbf{\textminus{}2.36 (0.15)} & \textbf{+0.67 (0.17)} & \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Cells: HV, median ratio to the hypervolume of the exact front of the same $K$; IGD$^{+}$, median, $\times 10^{3}$; $\bar R_{\mathrm{HV}}$, mean Friedman rank on HV among the 12 cells. Bold: numerically best median. $^{\dagger}$: best-ranked cell, or not significantly different from it (two-sided paired Wilcoxon test, Holm correction, $\alpha = 0.05$). $^{a}$GDE3; $^{b}$MO-MCDE with $M = 1$; $^{c}$MO-MC-SHADE with $M = 1$. Main effects: median over the 30 seeds of the per-seed difference between the mean of the cells at the new level and the mean of the cells at the reference level, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the new level in parentheses; bold: significant after Holm correction over the five main effects of each $K$ and indicator.}
+\end{table*}

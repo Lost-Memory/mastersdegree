@@ -1,0 +1,1 @@
+{'K': 3, 'n_pontos': 182, 'conjuntos': 20708500, 'expandidos': 3594, 'segundos': 62.66911244392395, 'semente': 'out_K2_enum/frente_exata_K2_enum.csv'}

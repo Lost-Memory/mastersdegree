@@ -1,0 +1,34 @@
+=== Ablacao_REO_V6 ===
+30 sementes | K = [2 5 13] | tecnicas: GDE3,MO_MCDE_M1,MO_MCSHADE_M1,MO_MCSHADE_M2,MO_MCSHADE_M8,MC_NSGA2,MC_NSGA2_M1,MC_MOPSO
+Lendo Custos.csv / GWP.csv...
+Auto-teste (DetermineDomination + NonDominatedSort, com e sem empates): OK.
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 12).
+Pool com 12 workers.
+==> K= 2  GDE3           rodando 30 sementes ... 1965 s | mediana N_nd = 28 | ETA restante ~ 12.6 h
+==> K= 2  MO_MCDE_M1     rodando 30 sementes ... 2391 s | mediana N_nd = 24 | ETA restante ~ 13.3 h
+==> K= 2  MO_MCSHADE_M1  rodando 30 sementes ... 3149 s | mediana N_nd = 40 | ETA restante ~ 14.6 h
+==> K= 2  MO_MCSHADE_M2  rodando 30 sementes ... 2480 s | mediana N_nd = 41 | ETA restante ~ 13.9 h
+==> K= 2  MO_MCSHADE_M8  rodando 30 sementes ... 2395 s | mediana N_nd = 37 | ETA restante ~ 13.1 h
+==> K= 2  MC_NSGA2       rodando 30 sementes ... 2263 s | mediana N_nd = 500 | ETA restante ~ 12.2 h
+==> K= 2  MC_NSGA2_M1    rodando 30 sementes ... 2468 s | mediana N_nd = 500 | ETA restante ~ 11.5 h
+==> K= 2  MC_MOPSO       rodando 30 sementes ... 2816 s | mediana N_nd = 420 | ETA restante ~ 11.1 h
+==> K= 5  GDE3           rodando 30 sementes ... 1235 s | mediana N_nd = 28 | ETA restante ~ 9.8 h
+==> K= 5  MO_MCDE_M1     rodando 30 sementes ... 1173 s | mediana N_nd = 37 | ETA restante ~ 8.7 h
+==> K= 5  MO_MCSHADE_M1  rodando 30 sementes ... 1637 s | mediana N_nd = 118 | ETA restante ~ 7.9 h
+==> K= 5  MO_MCSHADE_M2  rodando 30 sementes ... 1506 s | mediana N_nd = 105 | ETA restante ~ 7.1 h
+==> K= 5  MO_MCSHADE_M8  rodando 30 sementes ... 1371 s | mediana N_nd = 78 | ETA restante ~ 6.3 h
+==> K= 5  MC_NSGA2       rodando 30 sementes ... 1206 s | mediana N_nd = 500 | ETA restante ~ 5.6 h
+==> K= 5  MC_NSGA2_M1    rodando 30 sementes ... 1423 s | mediana N_nd = 500 | ETA restante ~ 4.9 h
+==> K= 5  MC_MOPSO       rodando 30 sementes ... 1725 s | mediana N_nd = 125 | ETA restante ~ 4.3 h
+==> K=13  GDE3           rodando 30 sementes ... 172 s | mediana N_nd = 42 | ETA restante ~ 3.6 h
+==> K=13  MO_MCDE_M1     rodando 30 sementes ... 268 s | mediana N_nd = 51 | ETA restante ~ 2.9 h
+==> K=13  MO_MCSHADE_M1  rodando 30 sementes ... 397 s | mediana N_nd = 500 | ETA restante ~ 2.3 h
+==> K=13  MO_MCSHADE_M2  rodando 30 sementes ... 269 s | mediana N_nd = 467 | ETA restante ~ 1.8 h
+==> K=13  MO_MCSHADE_M8  rodando 30 sementes ... 138 s | mediana N_nd = 109 | ETA restante ~ 1.3 h
+==> K=13  MC_NSGA2       rodando 30 sementes ... 139 s | mediana N_nd = 500 | ETA restante ~ 0.8 h
+==> K=13  MC_NSGA2_M1    rodando 30 sementes ... 344 s | mediana N_nd = 500 | ETA restante ~ 0.4 h
+==> K=13  MC_MOPSO       rodando 30 sementes ... 177 s | mediana N_nd = 95 | ETA restante ~ 0.0 h
+CSV consolidado: 24 checkpoints, 160580 linhas -> ablacao_resultados.csv
+
+=== CONCLUIDO === resultados em: <local>\dissertacao_runs\ablacao_out

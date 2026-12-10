@@ -1,8 +1,8 @@
 # Data license — Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-The **dataset** in the `data/` directory and the **result tables/figures** derived
-from it (`results/`, `figures/`) are licensed under the
-**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+The **dataset** in the `data/` directory and the **results, tables and figures** derived from it
+(`results/`, `figures/`, and everything in `article/` outside `article/code/`) are licensed under
+the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 
 - Full legal text: <https://creativecommons.org/licenses/by/4.0/legalcode>
 - Human-readable summary: <https://creativecommons.org/licenses/by/4.0/>
@@ -14,8 +14,13 @@ indicate if changes were made.
 
 ## How to attribute
 
-> Silva, M. C. (2026). *Multi-objective supplier selection for rare-earth-oxide
-> production — dataset and code.* CC BY 4.0. [Add DOI after archiving on Zenodo.]
+> Crepaldi da Silva, M., Lovón Canchumani, G. A., & Thom de Souza, R. C. (2026).
+> *Multi-objective supplier selection for rare-earth-oxide
+> production — dataset and code* (Version 2.0.0) [Data set and software]. Zenodo.
+> https://doi.org/10.5281/zenodo.21481073. CC BY 4.0.
+
+If you use the exact fronts or the experimental results, please also cite the article that the
+package accompanies (see `CITATION.cff`).
 
 ## Important provenance note
 
@@ -25,4 +30,5 @@ results** are released under CC BY 4.0. The **raw EcoInvent database is not part
 this dataset** and is governed by its own license; reproducing or extending the LCA
 inventory requires independent EcoInvent/SimaPro access.
 
-(The **code** in `code/` is licensed separately under the MIT License — see `LICENSE`.)
+(The **code** in `code/` and `article/code/` is licensed separately under the MIT License — see
+`LICENSE`.)

@@ -1,0 +1,39 @@
+\begin{table}[!t]
+\centering
+\caption{\textbf{Running time: cost of one evaluation and wall-clock time of complete runs}}
+\label{tab:timing}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\multicolumn{4}{l}{(a) One evaluation, single thread}\\
+\midrule
+$K$ & Evaluation ($\mu$s) & Repair ($\mu$s) & Repaired (\%)\\
+\midrule
+2 & 62.88 & 60.16 & 100.00\\
+3 & 52.43 & 51.73 & 100.00\\
+5 & 39.74 & 37.82 & 100.00\\
+8 & 29.00 & 27.21 & 100.00\\
+10 & 18.18 & 15.73 & 99.97\\
+13 & 1.77 & -- & --\\
+\midrule
+\multicolumn{4}{l}{(b) Complete run, $10^{6}$ evaluations (s)}\\
+\midrule
+Algorithm & $K = 2$ & $K = 5$ & $K = 13$\\
+\midrule
+MO-MC-SHADE & 148 & 181 & 52\\
+MO-MCDE & 88 & 102 & 41\\
+GDE3 & 123 & 189 & 80\\
+MO-SHADE & 156 & 114 & 38\\
+MOSaDE & 123 & 110 & 47\\
+MOEA/D-DE & 144 & 133 & 59\\
+MOEA/D & 155 & 142 & 87\\
+NSGA-II & 154 & 148 & 77\\
+SPEA2 & 2,276 & 653 & 108\\
+SMS-EMOA & 167 & 144 & 112\\
+MOPSO & 180 & 141 & 66\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\footnotesize (a) Minimum of six repetitions, in two sessions, over the same $2 \times 10^{5}$ random vectors; repair time measured separately on the rounded vectors. (b) Median wall-clock time of seeds 1 to 5, with five runs executed concurrently, one per worker, and the diagnostic counters of the quality experiments disabled.}
+\end{table}

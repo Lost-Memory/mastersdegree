@@ -1,158 +1,170 @@
 # Multi-objective supplier selection for rare-earth-oxide production — dataset and code
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21481074-blue.svg)](https://doi.org/10.5281/zenodo.21481074)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21481073-blue.svg)](https://doi.org/10.5281/zenodo.21481073)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-yellow.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 
-Open dataset and reproducible code for the bi-objective (cost vs. Global Warming
-Potential) supplier-selection problem studied in the master's dissertation of
-**Mateus Crepaldi da Silva** (Graduate Program in Computer Science — PPGCC,
-State University of Maringá — UEM, Brazil), supervised by
-**Prof. Dr. Rodrigo Clemente Thom de Souza**.
+Open dataset and code for the bi-objective supplier selection problem (total cost versus total
+global warming potential, GWP) in the production of rare earth oxides (REO): 13 inputs, each with
+500 candidate suppliers, expanded from a 13 × 4 life cycle inventory. Authors: **Mateus Crepaldi
+da Silva** (Graduate Program in Computer Science, PPGCC, State University of Maringá, UEM, Brazil),
+**Giancarlo Alfonso Lovón Canchumani** (Federal University of Paraná, UFPR, Brazil) and
+**Rodrigo Clemente Thom de Souza** (UEM and UFPR, Brazil; supervisor of the master's dissertation
+of the first version).
 
-> **Título (PT):** *Otimização Multiobjetivo da Cadeia de Suprimentos de Terras
-> Raras: Uma Abordagem Baseada em Inteligência de Enxame para o Balanço entre
-> Custos e Descarbonização.*
+The DOI above is the concept DOI; it resolves to the latest version.
 
----
+## Versions
 
-## Overview
+- **v2.0.0** (2026-12-09, this version) accompanies the article
+  M. Crepaldi da Silva, G. A. Lovón Canchumani, and R. C. Thom de Souza, "Multi-Child Differential
+  Evolution for Low-Carbon Rare Earth Supplier Selection: An Exact-Front Benchmark and Ablation
+  Study," *IEEE Access* (under review).
+  It adds the folder [`article/`](article/README.md): the exact Pareto fronts for K = 1, …, 13, the
+  code of the dynamic program and of its verification, the MATLAB code and the checkpoints of the
+  repeated runs made for the article, the approximation returned by every run of the quality
+  experiments and of the timed complete runs as CSV (including the reused runs of the first
+  version), the Python analysis code and all results, tables and figures. The 60 master–slave
+  timing runs record only times, and the single runs (MO-SMAC-PE, lexicographic local search, MILP
+  and scoring rules) are in `results/` and `article/results/deterministic/`. It also adds material
+  of the first version that the article reuses or that the dissertation promised for a later version
+  (see [`CHANGELOG.md`](CHANGELOG.md)).
+- **v1.0.0** (July 2026) is the material of the master's dissertation *Multi-objective Optimization
+  of the Rare Earth Supply Chain: Adaptive Multi-child Differential Evolution Approaches for the
+  Trade-off between Costs and Decarbonization* (in Portuguese: *Otimização Multiobjetivo da Cadeia de
+  Suprimentos de Terras Raras: Abordagens Baseadas em Evolução Diferencial Multi-child Adaptativa
+  para o Balanço entre Custos e Descarbonização*), PPGCC/UEM, 2026. Its files are kept in v2.0.0;
+  only the files listed in `CHANGELOG.md` were changed.
 
-The problem selects one supplier for each of **13 intermediate inputs** used in the
-production of rare-earth oxides (REO), minimising simultaneously the **total cost**
-and the **total Global Warming Potential** (GWP, kg CO₂-eq). Two regimes are studied:
+Defects of the first version, and the statements of its documentation that the article corrects,
+are listed in [`ERRATA.md`](ERRATA.md).
 
-- **Unconstrained (separable):** each input's supplier is chosen independently. The
-  exact Pareto front is obtained by decomposition (Minkowski sum of per-input local
-  fronts with dominance pruning — the *Pareto sum* operation): **1918 non-dominated
-  solutions**, cost ∈ [635.39, 7155.25], GWP ∈ [2.5956, 4.7994].
-- **Consolidation-constrained (NP-hard):** at most **K** distinct suppliers are
-  allowed in the whole chain (a bi-objective *p*-median variant). Runs for
-  K ∈ {2, 3, 5, 8, 10, 13} are provided.
+## The problem in brief
 
-A broad set of techniques is benchmarked against the exact front — metaheuristics
-(MOPSO, NSGA-II, MOGA, MOEA/D and variants, SI-CDC), multi-criteria methods (AHP,
-PROMETHEE, ELECTRE), exact/deterministic methods (MILP *p*-median, branch-and-bound,
-Lagrangian relaxation, lexicographic), plus three recent techniques: multi-child
-differential evolution in multi-objective form (**MO-MCDE**, **MO-MC-SHADE**) and
-multi-objective Bayesian algorithm configuration (**MO-SMAC-PE**).
+One supplier is chosen for each of the **13 inputs**; total cost and total GWP, both referred to
+1 kg of REO, are minimized.
 
-All techniques are the work of their original authors. MCDE and MC-SHADE (Storn) are
-single-objective optimisers, run here in multi-objective form by replacing the scalar
-parent–child selection with GDE3-style Pareto-dominance selection (Kukkonen &
-Lampinen, 2005); MO-SMAC is multi-objective by design (Rook et al.) and is used here
-as a direct solver rather than in its native algorithm-configuration role.
+- **Unconstrained regime.** The problem is separable, and its exact Pareto front follows from
+  iterated Pareto sums of the per-input fronts: **1,918 nondominated points**, cost in
+  [635.39, 7155.25] and GWP in [2.5956, 4.7994] kg CO₂-eq per kg of REO.
+- **Consolidation regime.** At most **K** distinct suppliers may be used in the whole chain (a
+  bi-objective variant of the *p*-median problem). The exact fronts for every K = 1, …, 13 were
+  computed by dynamic programming over partitions of the inputs (`article/exact/`).
 
 ## Repository structure
 
 ```
 .
-├── data/          Input dataset (synthetic 13×500 and original 13×4) + metadata
+├── data/                    Dataset: 13 × 500 matrices, original 13 × 4 inventory, generation metadata
 │   └── DATA_DICTIONARY.md
-├── code/
-│   ├── matlab/    Optimisers (benchmark + statistical-validation harness)
-│   ├── python/    Metrics, exact front, MO-SMAC run, significance tests
-│   └── README.md  How to run each script
-├── results/       Pareto fronts and quality-indicator tables
-│   └── estatistica_out/   30-run statistical study (raw data + summaries)
-├── figures/       Figures of the recent techniques and of the statistical study
-├── LICENSE        MIT (code)
-├── LICENSE-DATA.md  CC BY 4.0 (data)
-└── CITATION.cff   Citation metadata
+├── article/                 Material of the article (v2.0.0); start at article/README.md
+│   ├── exact/               Exact Pareto fronts for K = 1..13 and their verification
+│   ├── runs/                Checkpoints (.mat) of the runs of the article; approximations as CSV (runs/approximations)
+│   ├── results/             Indicators, statistical tests, tables, figures, timing
+│   ├── code/                MATLAB experiments, Python analysis, dynamic program and verification
+│   └── configurations.csv   Configuration names of the checkpoints, article labels and run counts
+├── code/                    Code of the first version (dissertation); see code/README.md
+│   ├── matlab/              Single-run benchmark, 30-run study, multi-child ablation (Ablacao_REO_V6.m)
+│   └── python/              Metrics, significance tests, ablation analysis, MO-SMAC-PE script
+├── results/                 Results of the first version
+│   ├── estatistica_out/     30-run study: CSV and tests of v1.0.0, checkpoints added in v2.0.0
+│   ├── ablacao_out/         Multi-child ablation of the dissertation (added in v2.0.0)
+│   └── mosmac_5000/         SMAC3 run histories of the 5,000-evaluation MO-SMAC-PE runs (added in v2.0.0)
+├── figures/                 Figures of the first version
+├── CHANGELOG.md
+├── ERRATA.md
+├── CITATION.cff, .zenodo.json
+├── LICENSE                  MIT (code)
+└── LICENSE-DATA.md          CC BY 4.0 (data and results)
 ```
+
+`data-availability-statement.md` is the data availability text of the dissertation (in Portuguese),
+kept unchanged from v1.0.0.
 
 ## The dataset
 
-- `data/Custos.csv`, `data/GWP.csv` — the **expanded synthetic** matrices: 13 rows
-  (inputs) × 500 columns (candidate suppliers). Separator `,`; decimal `.`; no quotes.
-- `data/Custos_Original.csv`, `data/GWP_Original.csv` — the **original 13×4** matrix
-  (four supply regions) that anchors the expansion.
-- `data/Metadados_Geracao.xlsx` — generation configuration (random seeds, correlation
-  target, region layout, preserved anchors, injected outliers).
+- `data/Custos.csv`, `data/GWP.csv`: the **expanded synthetic** matrices, 13 rows (inputs) ×
+  500 columns (candidate suppliers). Cost in currency units and GWP in kg CO₂-eq, both per kg of
+  REO. Separator `,`, decimal point `.`, no quotes.
+- `data/Custos_Original.csv`, `data/GWP_Original.csv`: the **original 13 × 4** inventory (four
+  regional suppliers per input) on which the expansion is anchored.
+- `data/Metadados_Geracao.xlsx`: generation metadata (random seeds, target correlation, region
+  layout, preserved anchors, injected outliers).
 
-The 500 suppliers are organised in four regions of 125 each — `CN-NM`, `RER`, `RoW`
-and `CN-NM ADAPTADO BR` — with the region encoded in each column name. The first
-supplier of each region (columns 1, 126, 251, 376) reproduces exactly the
-corresponding value of the original 13×4 matrix. The expansion is statistically
-controlled (log-normal in log-space, adaptive σ, cost–GWP correlation ρ = −0.75 by
-bivariate conditional sampling, intentional outliers). Reproducibility seeds:
-**cost = 42, GWP = 24**. See `data/DATA_DICTIONARY.md` for full column semantics.
+The 500 suppliers form four regions of 125, encoded in each column name: `CN-NM` (Inner Mongolia,
+China), `RER` (Europe), `RoW` (Rest of the World) and `CN-NM ADAPTADO BR` (Brazilian adaptation of
+the Chinese process with a cleaner electricity mix). The first supplier of each region (suppliers
+001, 126, 251 and 376) reproduces the corresponding values of the original 13 × 4 inventory (costs
+exactly; GWP rounded to 10⁻⁹, the resolution of `data/GWP.csv`), so the original instance is nested
+in the expanded one. The other suppliers were drawn by a bivariate parametric bootstrap in log
+space, with a standard deviation per input clipped to [0.08, 0.30], a target within-region
+correlation ρ = −0.75 between log cost and log GWP, and ten cost outliers and ten GWP outliers per
+input (five low and five high); two inputs are degenerate by construction (rare earth tailings have
+zero GWP and wastewater treatment has zero cost), and the degenerate inputs receive outliers only in
+their nonzero objective (120 cost and 120 GWP outliers in total). Seeds: **cost = 42,
+GWP = 24**. The expansion is a stress test with a known ground truth, not a sample of real
+suppliers. See `data/DATA_DICTIONARY.md` and Section III-E of the article.
 
-**Provenance note.** The original 13×4 values derive from a Life Cycle Assessment
-inventory (EcoInvent database via SimaPro, IPCC GWP-100 method). Only the aggregated
-cost/GWP figures are distributed here; the raw EcoInvent database is **not** included
-and requires a separate license.
+**Provenance.** The original 13 × 4 values derive from a life cycle inventory (Ecoinvent database,
+version 3, processed in SimaPro, IPCC GWP 100-year method). Only the aggregated cost and GWP values
+are distributed here; the Ecoinvent database itself is **not** included and requires a separate
+license.
 
-## Reproducing the results
+## Reproducing the article
 
-1. **Benchmark (both regimes)** — MATLAB (Parallel Computing, Optimization and
-   Statistics toolboxes). Place `Custos.csv` and `GWP.csv` next to the script and run
-   `code/matlab/Master_Optimizer_REO_V5_MC.m`. The constraint knob `K_MAX` selects
-   the regime; sweep K to reproduce the restricted runs. Output:
-   `Fronteira_Pareto_Global*.xlsx`.
-2. **Statistical validation** — run `code/matlab/Estatistica_REO_V5.m`; it executes
-   the five main stochastic techniques 30× (fixed seeds) for K ∈ {2, 5, 13},
-   resumable via per-checkpoint `.mat` files, and writes
-   `estatistica_out/estatistica_resultados.csv`.
-3. **Metrics and exact front** — Python 3.12+ (`pip install -r
-   code/python/requirements.txt`). Run `code/python/analise_v5.py` to recompute the
-   exact front (by decomposition) and the HV/IGD/GD/purity indicators against it.
-4. **Significance tests** — `code/python/testes_significancia.py` consumes the CSV
-   from step 2 and produces the Friedman / paired-Wilcoxon (Holm–Bonferroni) results
-   and the box-plot figure.
-5. **MO-SMAC** — `code/python/mosmac_reo.py` (uses the official `smac` package,
-   ParEGO variant).
+See [`article/README.md`](article/README.md): map of every table and figure to its file and
+script, the experiments and run counts, file formats, the exact fronts and their verification,
+timing, and how to rerun everything. In short, all Python results are recomputed from the stored
+runs by
 
-See `code/README.md` for command-line details.
+```bash
+pip install -r article/code/python/requirements.txt
+bash article/code/python/reproduzir.sh <new output folder>
+```
 
-## Results in this release
+## Reproducing the dissertation (v1.0.0)
 
-**Single-run benchmark.** Base-regime quality indicators (hypervolume as a fraction
-of the exact HV) are in `results/_metricas_v5.csv`; the restricted K = 5 indicators in
-`results/_metricas_k5_run1.csv`. Pareto fronts are in `results/Fronteira_Pareto_*`.
+The conclusions of the v1 30-run study are superseded by the article; see `ERRATA.md`.
 
-**30-run statistical study** (`results/estatistica_out/`): five stochastic techniques
-× 30 independent seeds × K ∈ {2, 5, 13}. Median hypervolume, as a fraction of the
-exact front:
+The first version benchmarked metaheuristics, simplified multi-criteria scoring rules and a
+weighted-sum MILP in single runs (`results/Fronteira_Pareto_Global.xlsx` for the unconstrained
+regime and `results/Fronteira_Pareto_Global_K5.xlsx` for K = 5), ran five stochastic techniques
+30 times for K ∈ {2, 5, 13} (`results/estatistica_out/`), and ran a multi-child ablation
+(`results/ablacao_out/`). The code is in `code/` (see `code/README.md`):
 
-| Technique | K = 2 | K = 5 | K = 13 |
-|---|---|---|---|
-| **MO-MC-SHADE** | **0.9311** | **0.9836** | **0.9923** |
-| NSGA-II | 0.9270 | 0.9756 | 0.9833 |
-| MOPSO | 0.9299 | 0.9686 | 0.9818 |
-| MO-MCDE | 0.9232 | 0.9645 | 0.9806 |
-| MOEA/D-AV | 0.9219 | 0.9513 | 0.9639 |
-
-Friedman rejects equality of the techniques at every K (p = 7.6e-20, 1.6e-17,
-3.0e-13). Paired Wilcoxon with Holm–Bonferroni correction confirms that
-**MO-MC-SHADE is significantly better than every other technique** at every K.
-Notably, MOEA/D-AV — the leader of the single-run benchmark — shows the largest
-variance and the worst mean rank under replication, i.e. its first place was an
-artefact of one favourable run. Raw per-solution data are in
-`estatistica_resultados.csv`; summaries in `_estatistica_resumo.csv`,
-`_estatistica_friedman.csv` and `_estatistica_pairwise.csv`; the distribution plot is
-`figures/fig11_estatistica_boxplot.png`.
-
-## How to cite
-
-If you use this dataset or code, please cite this record via its DOI:
-**[10.5281/zenodo.21481074](https://doi.org/10.5281/zenodo.21481074)**. A
-machine-readable citation is in [`CITATION.cff`](CITATION.cff).
+1. Single-run benchmark: `code/matlab/Master_Optimizer_REO_V5_MC.m` (MATLAB with the Parallel
+   Computing, Optimization and Statistics toolboxes; run from a folder that contains `Custos.csv`
+   and `GWP.csv`).
+2. 30-run study: `code/matlab/Estatistica_REO_V5.m`, then `code/python/testes_significancia.py`.
+3. Multi-child ablation: `code/matlab/Ablacao_REO_V6.m` (runs), then
+   `code/python/analise_ablacao.py` (tests and figures of the dissertation).
+4. Metrics: `code/python/analise_v5.py` and `code/python/analise_k5_run1.py`.
+5. MO-SMAC-PE: `code/python/mosmac_reo.py` (official `smac` package, ParEGO variant).
 
 ## License
 
-- **Code** — [MIT](LICENSE).
-- **Data** — [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DATA.md).
+- **Code** (`code/`, `article/code/`): [MIT](LICENSE).
+- **Data and results** (`data/`, `results/`, `figures/` and everything in `article/` outside
+  `article/code/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DATA.md).
+
+The MIT license covers the code in this repository; the dataset and the results derived from it are
+licensed separately under CC BY 4.0 (see `LICENSE-DATA.md`).
+
+## How to cite
+
+Please cite the article when it is published (until then, the reference above) and this package
+through its concept DOI, **[10.5281/zenodo.21481073](https://doi.org/10.5281/zenodo.21481073)**. A
+machine-readable citation is in [`CITATION.cff`](CITATION.cff).
+
+## Funding
+
+This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior –
+Brasil (CAPES) – Finance Code 001.
 
 ## Acknowledgments
 
-Third-party algorithms referenced but **not redistributed** here: SHADE (Tanabe &
-Fukunaga, 2013), JADE (Zhang & Sanderson, 2009), GDE3 (Kukkonen & Lampinen, 2005),
-MCDE/MC-SHADE (Storn & Price, 2025/2026), MO-SMAC (Rook, Bossek et al., 2026) and
-ParEGO (Knowles, 2006). The MO-SMAC run relies on the authors' official `smac`
-package.
-
----
-
-*Autor: Mateus Crepaldi da Silva · Orientador: Prof. Dr. Rodrigo Clemente Thom de
-Souza · PPGCC/UEM, 2026.*
+All algorithms are the work of their original authors; references are given in the article and in
+the dissertation. The MO-SMAC-PE runs rely on the official SMAC3 package. Claude (Anthropic) was
+used to assist in developing the code that computed the exact fronts (`article/code/exact/`) and the
+data-analysis scripts (`article/code/python/`), and in assembling this package and drafting its
+documentation. The authors reviewed all content and take full responsibility for it.

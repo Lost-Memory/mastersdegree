@@ -1,0 +1,22 @@
+# Python environment used for the analysis of the article (Python 3.14.6 on Windows); it reproduced
+# the files of article/results, including the PNG figures, byte for byte, except the measured times
+# of the scoring rules (article/README.md, Section 8). Paths are given from the repository root.
+# MO-SMAC-PE (code/python/mosmac_reo.py) ran in a separate environment: see
+# code/python/requirements.txt.
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+matplotlib==3.11.0
+openpyxl==3.1.5
+# dependencies of the packages above, as installed in that environment (Pillow writes the PNG files)
+contourpy==1.3.3
+cycler==0.12.1
+et-xmlfile==2.0.0
+fonttools==4.63.0
+kiwisolver==1.5.0
+packaging==26.2
+pillow==12.2.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzdata==2026.2

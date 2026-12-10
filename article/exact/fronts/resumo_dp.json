@@ -1,0 +1,106 @@
+{
+ "n": 13,
+ "F": 500,
+ "niveis": [
+  {
+   "k": 2,
+   "pontos": 62,
+   "seg": 119.4,
+   "parcial_medio": 39.897680097680094,
+   "parcial_max": 142
+  },
+  {
+   "k": 3,
+   "pontos": 182,
+   "seg": 163.6,
+   "parcial_medio": 83.7991452991453,
+   "parcial_max": 334
+  },
+  {
+   "k": 4,
+   "pontos": 254,
+   "seg": 386.0,
+   "parcial_medio": 137.46678876678877,
+   "parcial_max": 712
+  },
+  {
+   "k": 5,
+   "pontos": 303,
+   "seg": 316.1,
+   "parcial_medio": 200.73699633699633,
+   "parcial_max": 892
+  },
+  {
+   "k": 6,
+   "pontos": 494,
+   "seg": 269.1,
+   "parcial_medio": 267.62783882783884,
+   "parcial_max": 1098
+  },
+  {
+   "k": 7,
+   "pontos": 697,
+   "seg": 260.5,
+   "parcial_medio": 331.1001221001221,
+   "parcial_max": 1305
+  },
+  {
+   "k": 8,
+   "pontos": 781,
+   "seg": 139.4,
+   "parcial_medio": 381.6185592185592,
+   "parcial_max": 1464
+  },
+  {
+   "k": 9,
+   "pontos": 814,
+   "seg": 112.4,
+   "parcial_medio": 412.32759462759464,
+   "parcial_max": 1710
+  },
+  {
+   "k": 10,
+   "pontos": 918,
+   "seg": 71.8,
+   "parcial_medio": 425.7075702075702,
+   "parcial_max": 1829
+  },
+  {
+   "k": 11,
+   "pontos": 1159,
+   "seg": 29.5,
+   "parcial_medio": 429.6302808302808,
+   "parcial_max": 1918
+  },
+  {
+   "k": 12,
+   "pontos": 1431,
+   "seg": 9.6,
+   "parcial_medio": 430.3083028083028,
+   "parcial_max": 1918
+  },
+  {
+   "k": 13,
+   "pontos": 1918,
+   "seg": 1.4,
+   "parcial_medio": 0.0,
+   "parcial_max": 0
+  }
+ ],
+ "seg_total": 1884.3,
+ "pontos_por_K": {
+  "1": 9,
+  "2": 62,
+  "3": 182,
+  "4": 254,
+  "5": 303,
+  "6": 494,
+  "7": 697,
+  "8": 781,
+  "9": 814,
+  "10": 918,
+  "11": 1159,
+  "12": 1431,
+  "13": 1918
+ }
+}

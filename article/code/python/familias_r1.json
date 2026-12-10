@@ -1,0 +1,528 @@
+{
+ "principal": {
+  "K": [
+   2,
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp",
+   "IGD"
+  ],
+  "configs": [
+   [
+    "est:MO_MCSHADE",
+    "MO-MC-SHADE"
+   ],
+   [
+    "est:MO_MCDE",
+    "MO-MCDE"
+   ],
+   [
+    "abl:GDE3",
+    "GDE3"
+   ],
+   [
+    "comp:MOSHADE",
+    "MO-SHADE"
+   ],
+   [
+    "comp:MOSADE",
+    "MOSaDE"
+   ],
+   [
+    "comp:MOEADDE",
+    "MOEA/D-DE"
+   ],
+   [
+    "est:MOEAD_AV",
+    "MOEA/D"
+   ],
+   [
+    "est:NSGA2",
+    "NSGA-II"
+   ],
+   [
+    "comp:SPEA2",
+    "SPEA2"
+   ],
+   [
+    "comp:SMSEMOA",
+    "SMS-EMOA"
+   ],
+   [
+    "comp:MOPSO_C",
+    "MOPSO"
+   ]
+  ]
+ },
+ "fatorial": {
+  "K": [
+   2,
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "fat:FAT_rand1_fixed_clip_M1",
+    "rand/1, fixed, clip"
+   ],
+   [
+    "fat:FAT_rand1_fixed_mid_M1",
+    "rand/1, fixed, midpoint"
+   ],
+   [
+    "abl:MO_MCDE_M1",
+    "rand/1, dither, clip (MO-MCDE M=1)"
+   ],
+   [
+    "fat:FAT_rand1_dither_mid_M1",
+    "rand/1, dither, midpoint"
+   ],
+   [
+    "fat:FAT_rand1_shade_clip_M1",
+    "rand/1, SHADE, clip"
+   ],
+   [
+    "fat:FAT_rand1_shade_mid_M1",
+    "rand/1, SHADE, midpoint"
+   ],
+   [
+    "fat:FAT_ctpb_fixed_clip_M1",
+    "ctpb/1, fixed, clip"
+   ],
+   [
+    "fat:FAT_ctpb_fixed_mid_M1",
+    "ctpb/1, fixed, midpoint"
+   ],
+   [
+    "fat:FAT_ctpb_dither_clip_M1",
+    "ctpb/1, dither, clip"
+   ],
+   [
+    "fat:FAT_ctpb_dither_mid_M1",
+    "ctpb/1, dither, midpoint"
+   ],
+   [
+    "fat:FAT_ctpb_shade_clip_M1",
+    "ctpb/1, SHADE, clip"
+   ],
+   [
+    "abl:MO_MCSHADE_M1",
+    "ctpb/1, SHADE, midpoint (MO-MC-SHADE M=1)"
+   ]
+  ]
+ },
+ "multifilho": {
+  "K": [
+   2,
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "abl:MO_MCSHADE_M1",
+    "MO-MC-SHADE M=1"
+   ],
+   [
+    "abl:MO_MCSHADE_M2",
+    "MO-MC-SHADE M=2"
+   ],
+   [
+    "est:MO_MCSHADE",
+    "MO-MC-SHADE M=4"
+   ],
+   [
+    "abl:MO_MCSHADE_M8",
+    "MO-MC-SHADE M=8"
+   ],
+   [
+    "abl:MO_MCDE_M1",
+    "MO-MCDE M=1"
+   ],
+   [
+    "est:MO_MCDE",
+    "MO-MCDE M=4"
+   ],
+   [
+    "est:NSGA2",
+    "NSGA-II"
+   ],
+   [
+    "abl:MC_NSGA2_M1",
+    "MC-NSGA-II M=1"
+   ],
+   [
+    "abl:MC_NSGA2",
+    "MC-NSGA-II M=4"
+   ],
+   [
+    "comp:MOPSO_C",
+    "MOPSO"
+   ],
+   [
+    "extra:MC_MOPSO_C",
+    "MC-MOPSO M=4"
+   ]
+  ],
+  "contrastes": [
+   [
+    "abl:MO_MCSHADE_M1",
+    "abl:MO_MCSHADE_M2",
+    "MO-MC-SHADE M 1->2"
+   ],
+   [
+    "abl:MO_MCSHADE_M1",
+    "est:MO_MCSHADE",
+    "MO-MC-SHADE M 1->4"
+   ],
+   [
+    "abl:MO_MCSHADE_M1",
+    "abl:MO_MCSHADE_M8",
+    "MO-MC-SHADE M 1->8"
+   ],
+   [
+    "abl:MO_MCDE_M1",
+    "est:MO_MCDE",
+    "MO-MCDE M 1->4"
+   ],
+   [
+    "est:NSGA2",
+    "abl:MC_NSGA2_M1",
+    "NSGA-II -> MC-NSGA-II M=1"
+   ],
+   [
+    "abl:MC_NSGA2_M1",
+    "abl:MC_NSGA2",
+    "MC-NSGA-II M 1->4"
+   ],
+   [
+    "comp:MOPSO_C",
+    "extra:MC_MOPSO_C",
+    "MOPSO -> MC-MOPSO M=4"
+   ]
+  ]
+ },
+ "codificacao": {
+  "K": [
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "est:MO_MCSHADE",
+    "MO-MC-SHADE, original labels"
+   ],
+   [
+    "enc:ENC_perm_MCSHADE_M4",
+    "MO-MC-SHADE, permuted labels"
+   ],
+   [
+    "enc:ENC_sort_MCSHADE_M4",
+    "MO-MC-SHADE, cost-sorted labels"
+   ],
+   [
+    "est:MO_MCDE",
+    "MO-MCDE, original labels"
+   ],
+   [
+    "enc:ENC_perm_MCDE_M4",
+    "MO-MCDE, permuted labels"
+   ],
+   [
+    "enc:ENC_sort_MCDE_M4",
+    "MO-MCDE, cost-sorted labels"
+   ],
+   [
+    "est:NSGA2",
+    "NSGA-II, original labels"
+   ],
+   [
+    "enc:ENC_perm_NSGA2",
+    "NSGA-II, permuted labels"
+   ],
+   [
+    "enc:ENC_sort_NSGA2",
+    "NSGA-II, cost-sorted labels"
+   ]
+  ],
+  "contrastes": [
+   [
+    "est:MO_MCSHADE",
+    "enc:ENC_perm_MCSHADE_M4",
+    "MO-MC-SHADE orig->perm"
+   ],
+   [
+    "est:MO_MCSHADE",
+    "enc:ENC_sort_MCSHADE_M4",
+    "MO-MC-SHADE orig->sort"
+   ],
+   [
+    "est:MO_MCDE",
+    "enc:ENC_perm_MCDE_M4",
+    "MO-MCDE orig->perm"
+   ],
+   [
+    "est:MO_MCDE",
+    "enc:ENC_sort_MCDE_M4",
+    "MO-MCDE orig->sort"
+   ],
+   [
+    "est:NSGA2",
+    "enc:ENC_perm_NSGA2",
+    "NSGA-II orig->perm"
+   ],
+   [
+    "est:NSGA2",
+    "enc:ENC_sort_NSGA2",
+    "NSGA-II orig->sort"
+   ]
+  ]
+ },
+ "reparo": {
+  "K": [
+   2,
+   5
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "est:MO_MCSHADE",
+    "MO-MC-SHADE, R0 (greedy, equal weights)"
+   ],
+   [
+    "rep:REP_RW_MCSHADE_M4",
+    "MO-MC-SHADE, RW (random weights)"
+   ],
+   [
+    "rep:REP_RG_MCSHADE_M4",
+    "MO-MC-SHADE, RG (least-loss removal)"
+   ],
+   [
+    "rep:REP_RR_MCSHADE_M4",
+    "MO-MC-SHADE, RR (random)"
+   ],
+   [
+    "rep:REP_LAM_MCSHADE_M4",
+    "MO-MC-SHADE, R0 Lamarckian"
+   ],
+   [
+    "est:NSGA2",
+    "NSGA-II, R0"
+   ],
+   [
+    "rep:REP_RW_NSGA2",
+    "NSGA-II, RW"
+   ],
+   [
+    "rep:REP_RG_NSGA2",
+    "NSGA-II, RG"
+   ],
+   [
+    "rep:REP_RR_NSGA2",
+    "NSGA-II, RR"
+   ],
+   [
+    "rep:REP_LAM_NSGA2",
+    "NSGA-II, R0 Lamarckian"
+   ],
+   [
+    "comp:MOSHADE",
+    "MO-SHADE, R0"
+   ],
+   [
+    "repx:REP_RW_MOSHADE",
+    "MO-SHADE, RW"
+   ],
+   [
+    "comp:MOSADE",
+    "MOSaDE, R0"
+   ],
+   [
+    "repx:REP_RW_MOSADE",
+    "MOSaDE, RW"
+   ]
+  ],
+  "contrastes": [
+   [
+    "est:MO_MCSHADE",
+    "rep:REP_RW_MCSHADE_M4",
+    "MO-MC-SHADE R0->RW"
+   ],
+   [
+    "est:MO_MCSHADE",
+    "rep:REP_RG_MCSHADE_M4",
+    "MO-MC-SHADE R0->RG"
+   ],
+   [
+    "est:MO_MCSHADE",
+    "rep:REP_RR_MCSHADE_M4",
+    "MO-MC-SHADE R0->RR"
+   ],
+   [
+    "est:MO_MCSHADE",
+    "rep:REP_LAM_MCSHADE_M4",
+    "MO-MC-SHADE Baldwin->Lamarck"
+   ],
+   [
+    "est:NSGA2",
+    "rep:REP_RW_NSGA2",
+    "NSGA-II R0->RW"
+   ],
+   [
+    "est:NSGA2",
+    "rep:REP_RG_NSGA2",
+    "NSGA-II R0->RG"
+   ],
+   [
+    "est:NSGA2",
+    "rep:REP_RR_NSGA2",
+    "NSGA-II R0->RR"
+   ],
+   [
+    "est:NSGA2",
+    "rep:REP_LAM_NSGA2",
+    "NSGA-II Baldwin->Lamarck"
+   ],
+   [
+    "comp:MOSHADE",
+    "repx:REP_RW_MOSHADE",
+    "MO-SHADE R0->RW"
+   ],
+   [
+    "comp:MOSADE",
+    "repx:REP_RW_MOSADE",
+    "MOSaDE R0->RW"
+   ]
+  ]
+ },
+ "parametros": {
+  "K": [
+   2,
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "est:NSGA2",
+    "NSGA-II"
+   ],
+   [
+    "extra:NSGA2_SBX",
+    "NSGA-II, original settings"
+   ],
+   [
+    "est:MOEAD_AV",
+    "MOEA/D"
+   ],
+   [
+    "extra:MOEAD_SBX",
+    "MOEA/D, original settings"
+   ],
+   [
+    "comp:MOPSO_C",
+    "MOPSO"
+   ],
+   [
+    "extra:MOPSO_STD",
+    "MOPSO, original settings"
+   ]
+  ],
+  "contrastes": [
+   [
+    "est:NSGA2",
+    "extra:NSGA2_SBX",
+    "NSGA-II -> original settings"
+   ],
+   [
+    "est:MOEAD_AV",
+    "extra:MOEAD_SBX",
+    "MOEA/D -> original settings"
+   ],
+   [
+    "comp:MOPSO_C",
+    "extra:MOPSO_STD",
+    "MOPSO -> original settings"
+   ]
+  ]
+ },
+ "controle": {
+  "K": [
+   2,
+   5,
+   13
+  ],
+  "metricas": [
+   "HV",
+   "IGDp"
+  ],
+  "configs": [
+   [
+    "fat:FAT_rand1_shade_mid_M1",
+    "rand/1, memory"
+   ],
+   [
+    "cong:FAT_rand1_shade0_mid_M1",
+    "rand/1, frozen memory"
+   ],
+   [
+    "abl:MO_MCSHADE_M1",
+    "current-to-pbest/1, memory"
+   ],
+   [
+    "cong:FAT_ctpb_shade0_mid_M1",
+    "current-to-pbest/1, frozen memory"
+   ],
+   [
+    "fat:FAT_rand1_fixed_mid_M1",
+    "rand/1, F = 0.5, Cr = 0.9"
+   ],
+   [
+    "cong:FAT_rand1_fixed05_mid_M1",
+    "rand/1, F = 0.5, Cr = 0.5"
+   ]
+  ],
+  "contrastes": [
+   [
+    "fat:FAT_rand1_shade_mid_M1",
+    "cong:FAT_rand1_shade0_mid_M1",
+    "rand/1: memory -> frozen memory"
+   ],
+   [
+    "abl:MO_MCSHADE_M1",
+    "cong:FAT_ctpb_shade0_mid_M1",
+    "current-to-$p$best/1: memory -> frozen memory"
+   ],
+   [
+    "fat:FAT_rand1_fixed_mid_M1",
+    "cong:FAT_rand1_fixed05_mid_M1",
+    "rand/1, fixed $F = 0.5$: $Cr = 0.9$ -> $Cr = 0.5$"
+   ],
+   [
+    "cong:FAT_rand1_fixed05_mid_M1",
+    "cong:FAT_rand1_shade0_mid_M1",
+    "rand/1: fixed $F = Cr = 0.5$ -> frozen memory"
+   ]
+  ]
+ }
+}

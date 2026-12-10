@@ -1,0 +1,24 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Planned contrasts of the multi-child ablation}}
+\label{tab:multichild}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{$K = 2$} & \multicolumn{2}{c}{$K = 5$} & \multicolumn{2}{c}{$K = 13$}\\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Contrast & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$\\
+\midrule
+MO-MC-SHADE, $M$: 1 $\to$ 2 & +0.45 (0.55) & \textminus{}0.11 (0.55) & \textminus{}1.69 (0.36) & +0.35 (0.37) & \textminus{}0.62 (0.32) & +0.11 (0.34)\\
+MO-MC-SHADE, $M$: 1 $\to$ 4 & +0.43 (0.52) & \textminus{}0.07 (0.51) & \textbf{\textminus{}4.47 (0.19)} & \textbf{+1.15 (0.21)} & \textminus{}1.22 (0.35) & +0.19 (0.31)\\
+MO-MC-SHADE, $M$: 1 $\to$ 8 & \textminus{}0.55 (0.42) & +0.25 (0.42) & \textbf{\textminus{}7.81 (0.09)} & \textbf{+1.91 (0.12)} & \textbf{\textminus{}0.63 (0.33)} & \textbf{+0.69 (0.11)}\\
+MO-MCDE, $M$: 1 $\to$ 4 & \textminus{}1.29 (0.36) & +0.58 (0.34) & \textbf{\textminus{}6.20 (0.30)} & +1.57 (0.34) & \textbf{\textminus{}4.85 (0.08)} & \textbf{+1.36 (0.07)}\\
+NSGA-II $\to$ MC-NSGA-II ($M = 1$) & \textminus{}0.35 (0.43) & +0.31 (0.41) & \textminus{}0.27 (0.41) & +0.15 (0.41) & +0.13 (0.47) & +0.05 (0.45)\\
+MC-NSGA-II, $M$: 1 $\to$ 4 & \textminus{}1.04 (0.37) & +0.94 (0.37) & \textminus{}0.13 (0.48) & +0.10 (0.50) & \textminus{}0.07 (0.50) & \textminus{}0.01 (0.51)\\
+MOPSO $\to$ MC-MOPSO ($M = 4$) & \textminus{}0.46 (0.34) & +0.59 (0.32) & \textminus{}4.89 (0.38) & +3.43 (0.42) & \textminus{}8.04 (0.29) & \textbf{+1.75 (0.26)}\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Difference between the medians of the modified and the reference configuration, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the modified configuration in parentheses. Bold: significant after Holm correction within the family (two-sided paired Wilcoxon test, $\alpha = 0.05$).}
+\end{table*}

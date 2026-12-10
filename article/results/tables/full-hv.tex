@@ -1,0 +1,31 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Detailed test results of the eleven algorithms on HV}}
+\label{tab:full-hv}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{lrrrrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{5}{c}{$K = 2$} & \multicolumn{5}{c}{$K = 5$} & \multicolumn{5}{c}{$K = 13$}\\
+\cmidrule(lr){2-6} \cmidrule(lr){7-11} \cmidrule(lr){12-16}
+Algorithm & Median & $\bar R$ & $A_{12}$ & $p_{W}$ & $p_{z}$ & Median & $\bar R$ & $A_{12}$ & $p_{W}$ & $p_{z}$ & Median & $\bar R$ & $A_{12}$ & $p_{W}$ & $p_{z}$\\
+\midrule
+MO-MC-SHADE & 0.9992 & 3.30 & 0.87 & $3.6\times10^{-5}$ & 0.048 & 0.9921 & 4.63 & 0.87 & $6.3\times10^{-4}$ & 0.020 & 0.9923 & 5.27$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $2.4\times10^{-4}$\\
+MO-MCDE & 0.9931 & 9.83$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $4.3\times10^{-22}$ & 0.9689 & 9.10$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $8.6\times10^{-15}$ & 0.9806 & 8.87$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $1.9\times10^{-15}$\\
+GDE3 & 0.9955 & 7.97$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $9.0\times10^{-14}$ & 0.9703 & 8.93$^{\ast}$ & 0.99 & $1.9\times10^{-8}$ & $3.6\times10^{-14}$ & 0.9809 & 8.73$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $6.2\times10^{-15}$\\
+MO-SHADE & 0.9993 & 2.47 & 0.83 & 0.007 & 0.199 & 0.9989 & 2.23 & -- & -- & -- & 0.9985 & 1.83 & -- & -- & --\\
+MOSaDE & 0.9994 & 1.37 & -- & -- & -- & 0.9987 & 2.33 & 0.62 & 0.280 & 0.907 & 0.9931 & 3.87 & 0.80 & $1.8\times10^{-5}$ & 0.035\\
+MOEA/D-DE & 0.9975 & 4.67$^{\ast}$ & 0.97 & $4.9\times10^{-7}$ & $4.7\times10^{-4}$ & 0.9865 & 6.03$^{\ast}$ & 0.92 & $1.5\times10^{-6}$ & $5.5\times10^{-5}$ & 0.9952 & 5.40$^{\ast}$ & 0.99 & $1.9\times10^{-8}$ & $1.6\times10^{-4}$\\
+MOEA/D & 0.9935 & 10.00$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $6.7\times10^{-23}$ & 0.9583 & 10.00$^{\ast}$ & 0.99 & $1.9\times10^{-8}$ & $1.2\times10^{-18}$ & 0.9639 & 10.47$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $6.7\times10^{-23}$\\
+NSGA-II & 0.9963 & 6.87$^{\ast}$ & 0.98 & $1.9\times10^{-8}$ & $8.0\times10^{-10}$ & 0.9852 & 5.10$^{\ast}$ & 0.89 & $1.6\times10^{-5}$ & 0.004 & 0.9833 & 6.90$^{\ast}$ & 0.91 & $4.1\times10^{-7}$ & $2.0\times10^{-8}$\\
+SPEA2 & 0.9979 & 4.13$^{\ast}$ & 0.97 & $1.9\times10^{-8}$ & 0.004 & 0.9986 & 3.77 & 0.70 & 0.127 & 0.147 & 0.9983 & 3.37 & 0.69 & 0.003 & 0.073\\
+SMS-EMOA & 0.9943 & 8.87$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $1.6\times10^{-17}$ & 0.9949 & 4.63 & 0.90 & $1.1\times10^{-4}$ & 0.020 & 0.9975 & 4.10 & 0.82 & $5.7\times10^{-4}$ & 0.024\\
+MOPSO & 0.9965 & 6.53$^{\ast}$ & 0.99 & $1.9\times10^{-8}$ & $8.0\times10^{-9}$ & 0.9712 & 9.23$^{\ast}$ & 1.00 & $2.6\times10^{-8}$ & $2.7\times10^{-15}$ & 0.9881 & 7.20$^{\ast}$ & 1.00 & $1.9\times10^{-8}$ & $2.6\times10^{-9}$\\
+\midrule
+Friedman $p$ & \multicolumn{5}{c}{$3.2\times10^{-47}$} & \multicolumn{5}{c}{$2.3\times10^{-42}$} & \multicolumn{5}{c}{$2.5\times10^{-36}$}\\
+Nemenyi CD & \multicolumn{5}{c}{2.76} & \multicolumn{5}{c}{2.76} & \multicolumn{5}{c}{2.76}\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Median: median over 30 runs. $\bar R$: mean rank (1 is best); $^{\ast}$: rank differs from that of the best-ranked algorithm by more than the Nemenyi critical difference. $A_{12}$: probability that the best-ranked algorithm attains a better value than the algorithm of the row (ties count one half). $p_{W}$: two-sided paired Wilcoxon test against the best-ranked algorithm; $p_{z}$: rank-based $z$-test against it; both with Holm correction over the ten comparisons. Dashes in a row: best-ranked algorithm.}
+\end{table*}

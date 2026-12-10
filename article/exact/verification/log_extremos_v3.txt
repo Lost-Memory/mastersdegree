@@ -1,0 +1,12 @@
+{'K': 2, 'custo_min': 669.060427, 'gwp_no_custo_min': 7.454196214, 'gwp_min': 2.725896003, 'custo_no_gwp_min': 2222.826622, 'lex_ok': True, 'seg': 21.951802968978882}
+{'K': 3, 'custo_min': 656.652829, 'gwp_no_custo_min': 7.60047285, 'gwp_min': 2.668680067, 'custo_no_gwp_min': 2122.400126, 'lex_ok': True, 'seg': 32.23028254508972}
+{'K': 4, 'custo_min': 643.833542, 'gwp_no_custo_min': 4.040881439, 'gwp_min': 2.631428696, 'custo_no_gwp_min': 3624.920609, 'lex_ok': True, 'seg': 16.341052532196045}
+{'K': 5, 'custo_min': 639.279305, 'gwp_no_custo_min': 4.725500135, 'gwp_min': 2.619543159, 'custo_no_gwp_min': 2126.889984, 'lex_ok': True, 'seg': 21.211459636688232}
+{'K': 6, 'custo_min': 636.657279, 'gwp_no_custo_min': 4.725585205, 'gwp_min': 2.611206163, 'custo_no_gwp_min': 2178.173798, 'lex_ok': True, 'seg': 18.356614589691162}
+{'K': 7, 'custo_min': 635.953034, 'gwp_no_custo_min': 27.422551915, 'gwp_min': 2.606482354, 'custo_no_gwp_min': 2178.15569, 'lex_ok': True, 'seg': 12.971426725387573}
+{'K': 8, 'custo_min': 635.577505, 'gwp_no_custo_min': 4.832531834, 'gwp_min': 2.601850732, 'custo_no_gwp_min': 2181.966597, 'lex_ok': True, 'seg': 21.035016536712646}
+{'K': 9, 'custo_min': 635.470004, 'gwp_no_custo_min': 4.762212966, 'gwp_min': 2.598001703, 'custo_no_gwp_min': 7162.254377, 'lex_ok': True, 'seg': 16.813226222991943}
+{'K': 10, 'custo_min': 635.42846, 'gwp_no_custo_min': 4.819972763, 'gwp_min': 2.596385101, 'custo_no_gwp_min': 7161.921432, 'lex_ok': True, 'seg': 15.739797592163086}
+{'K': 11, 'custo_min': 635.403999, 'gwp_no_custo_min': 4.805224227, 'gwp_min': 2.595678628, 'custo_no_gwp_min': 7162.316698, 'lex_ok': True, 'seg': 14.70538067817688}
+{'K': 12, 'custo_min': 635.390701, 'gwp_no_custo_min': 4.804369413, 'gwp_min': 2.595622509, 'custo_no_gwp_min': 7159.96254, 'lex_ok': True, 'seg': 15.298156976699829}
+{'K': 13, 'custo_min': 635.390701, 'gwp_no_custo_min': 4.799384621, 'gwp_min': 2.595622509, 'custo_no_gwp_min': 7155.248892, 'lex_ok': True, 'seg': 15.335651159286499}

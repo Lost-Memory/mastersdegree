@@ -1,0 +1,63 @@
+=== Tempo_R1 | 2026-12-09 18:00:44 ===
+CPU: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel | nucleos fisicos: 14
+A: K=13 rep 1: 1.885 us/aval (reparo 0.001 us/aval, 0.0% reparadas)
+A: K=13 rep 2: 1.797 us/aval (reparo 0.000 us/aval, 0.0% reparadas)
+A: K=13 rep 3: 1.774 us/aval (reparo 0.000 us/aval, 0.0% reparadas)
+A: K=10 rep 1: 20.481 us/aval (reparo 15.728 us/aval, 100.0% reparadas)
+A: K=10 rep 2: 18.841 us/aval (reparo 15.842 us/aval, 100.0% reparadas)
+A: K=10 rep 3: 18.182 us/aval (reparo 16.203 us/aval, 100.0% reparadas)
+A: K= 8 rep 1: 49.897 us/aval (reparo 77.368 us/aval, 100.0% reparadas)
+A: K= 8 rep 2: 60.772 us/aval (reparo 72.694 us/aval, 100.0% reparadas)
+A: K= 8 rep 3: 65.327 us/aval (reparo 58.340 us/aval, 100.0% reparadas)
+A: K= 5 rep 1: 94.597 us/aval (reparo 78.947 us/aval, 100.0% reparadas)
+A: K= 5 rep 2: 39.745 us/aval (reparo 37.824 us/aval, 100.0% reparadas)
+A: K= 5 rep 3: 39.971 us/aval (reparo 67.773 us/aval, 100.0% reparadas)
+A: K= 3 rep 1: 101.541 us/aval (reparo 58.461 us/aval, 100.0% reparadas)
+A: K= 3 rep 2: 52.426 us/aval (reparo 51.728 us/aval, 100.0% reparadas)
+A: K= 3 rep 3: 53.039 us/aval (reparo 58.584 us/aval, 100.0% reparadas)
+A: K= 2 rep 1: 111.008 us/aval (reparo 68.726 us/aval, 100.0% reparadas)
+A: K= 2 rep 2: 62.875 us/aval (reparo 73.299 us/aval, 100.0% reparadas)
+A: K= 2 rep 3: 64.852 us/aval (reparo 60.160 us/aval, 100.0% reparadas)
+C: tau=  0.0 ms M=1 W= 1: 1.45 s (gerar 0.19, avaliar 0.97, selecionar 0.23)
+C: tau=  0.0 ms M=4 W= 1: 1.19 s (gerar 0.11, avaliar 0.99, selecionar 0.09)
+C: tau=  1.0 ms M=1 W= 1: 23.62 s (gerar 0.25, avaliar 23.12, selecionar 0.25)
+C: tau=  1.0 ms M=4 W= 1: 23.79 s (gerar 0.23, avaliar 23.45, selecionar 0.11)
+C: tau= 10.0 ms M=1 W= 1: 210.23 s (gerar 0.24, avaliar 209.74, selecionar 0.25)
+C: tau= 10.0 ms M=4 W= 1: 210.50 s (gerar 0.21, avaliar 210.17, selecionar 0.11)
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 2).
+C: tau=  0.0 ms M=1 W= 2: 2.75 s (gerar 0.15, avaliar 2.17, selecionar 0.20)
+C: tau=  0.0 ms M=4 W= 2: 1.10 s (gerar 0.09, avaliar 0.89, selecionar 0.11)
+C: tau=  1.0 ms M=1 W= 2: 12.24 s (gerar 0.13, avaliar 11.93, selecionar 0.16)
+C: tau=  1.0 ms M=4 W= 2: 11.59 s (gerar 0.08, avaliar 11.40, selecionar 0.10)
+C: tau= 10.0 ms M=1 W= 2: 106.56 s (gerar 0.19, avaliar 106.15, selecionar 0.20)
+C: tau= 10.0 ms M=4 W= 2: 105.79 s (gerar 0.12, avaliar 105.55, selecionar 0.11)
+Parallel pool using the 'local' profile is shutting down.
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 4).
+C: tau=  0.0 ms M=1 W= 4: 3.62 s (gerar 0.29, avaliar 2.81, selecionar 0.33)
+C: tau=  0.0 ms M=4 W= 4: 1.11 s (gerar 0.11, avaliar 0.85, selecionar 0.13)
+C: tau=  1.0 ms M=1 W= 4: 8.07 s (gerar 0.20, avaliar 7.58, selecionar 0.27)
+C: tau=  1.0 ms M=4 W= 4: 7.24 s (gerar 0.16, avaliar 6.91, selecionar 0.16)
+C: tau= 10.0 ms M=1 W= 4: 54.89 s (gerar 0.21, avaliar 54.40, selecionar 0.26)
+C: tau= 10.0 ms M=4 W= 4: 54.04 s (gerar 0.12, avaliar 53.77, selecionar 0.14)
+Parallel pool using the 'local' profile is shutting down.
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 8).
+C: tau=  0.0 ms M=1 W= 8: 6.35 s (gerar 0.49, avaliar 5.20, selecionar 0.43)
+C: tau=  0.0 ms M=4 W= 8: 1.24 s (gerar 0.15, avaliar 0.88, selecionar 0.19)
+C: tau=  1.0 ms M=1 W= 8: 5.11 s (gerar 0.21, avaliar 4.61, selecionar 0.26)
+C: tau=  1.0 ms M=4 W= 8: 3.72 s (gerar 0.11, avaliar 3.46, selecionar 0.13)
+C: tau= 10.0 ms M=1 W= 8: 28.40 s (gerar 0.18, avaliar 27.98, selecionar 0.22)
+C: tau= 10.0 ms M=4 W= 8: 27.67 s (gerar 0.14, avaliar 27.35, selecionar 0.14)
+Parallel pool using the 'local' profile is shutting down.
+Starting parallel pool (parpool) using the 'local' profile ...
+Connected to the parallel pool (number of workers: 12).
+C: tau=  0.0 ms M=1 W=12: 6.10 s (gerar 0.30, avaliar 5.07, selecionar 0.37)
+C: tau=  0.0 ms M=4 W=12: 1.49 s (gerar 0.18, avaliar 1.09, selecionar 0.19)
+C: tau=  1.0 ms M=1 W=12: 4.79 s (gerar 0.23, avaliar 4.27, selecionar 0.26)
+C: tau=  1.0 ms M=4 W=12: 3.05 s (gerar 0.13, avaliar 2.77, selecionar 0.14)
+C: tau= 10.0 ms M=1 W=12: 20.50 s (gerar 0.21, avaliar 20.05, selecionar 0.22)
+C: tau= 10.0 ms M=4 W=12: 18.63 s (gerar 0.12, avaliar 18.37, selecionar 0.12)
+Parallel pool using the 'local' profile is shutting down.
+=== CONCLUIDO 2026-12-09 18:24:00 ===

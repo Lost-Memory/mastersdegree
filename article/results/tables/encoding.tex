@@ -1,0 +1,23 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Effect of the order of the supplier labels}}
+\label{tab:encoding}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$K = 5$} & \multicolumn{2}{c}{$K = 13$}\\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Contrast & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$\\
+\midrule
+MO-MC-SHADE: original $\to$ permuted & \textbf{\textminus{}5.80 (0.05)} & \textbf{+1.73 (0.03)} & \textbf{\textminus{}3.21 (0.17)} & \textbf{+1.72 (0.10)}\\
+MO-MC-SHADE: original $\to$ cost-sorted & \textbf{\textminus{}4.47 (0.10)} & \textbf{+0.92 (0.15)} & \textbf{\textminus{}10.20 (0.05)} & \textbf{+2.74 (0.09)}\\
+MO-MCDE: original $\to$ permuted & +3.11 (0.63) & \textminus{}0.49 (0.54) & \textbf{\textminus{}12.75 (0.06)} & \textbf{+7.02 (0.06)}\\
+MO-MCDE: original $\to$ cost-sorted & \textbf{+8.91 (0.83)} & \textbf{\textminus{}1.79 (0.72)} & +3.25 (0.69) & \textbf{\textminus{}0.93 (0.71)}\\
+NSGA-II: original $\to$ permuted & \textbf{\textminus{}4.67 (0.29)} & \textbf{+2.15 (0.32)} & +3.97 (0.58) & +0.22 (0.44)\\
+NSGA-II: original $\to$ cost-sorted & \textminus{}3.68 (0.30) & \textbf{+1.44 (0.33)} & \textminus{}0.10 (0.47) & \textminus{}0.29 (0.52)\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Difference between the medians of the modified and the reference configuration, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the modified configuration in parentheses. Bold: significant after Holm correction within the family (two-sided paired Wilcoxon test, $\alpha = 0.05$). Original: regional blocks of 125 suppliers; permuted: labels of each input permuted at random; cost-sorted: labels of each input sorted by increasing cost. MO-MC-SHADE and MO-MCDE with $M = 4$.}
+\end{table*}

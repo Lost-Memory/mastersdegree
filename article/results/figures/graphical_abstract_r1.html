@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Graphical abstract (R1)</title>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<style>
+  /* 1250 CSS px = 7.16 in (largura de página do IEEE): 1 px ~ 0.41 pt */
+  :root {
+    --ink: #1d2733; --muted: #4f5d6b;
+    --c1: #b5651d; --c1l: #fbefe3;
+    --c2: #1f5fa8; --c2l: #e6effa;
+    --c3: #6b3fa0; --c3l: #f0e9f8;
+    --c4: #0f7d74; --c4l: #e2f4f2;
+    --c5: #2e7d32; --c5l: #e7f4e8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1250px; background: #fff; font-family: Arial, Helvetica, sans-serif; color: var(--ink); }
+  .wrap { width: 1250px; padding: 16px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+  .banner { border-radius: 14px; padding: 12px 18px; color: #fff; display: flex; align-items: center; gap: 14px;
+            background: linear-gradient(100deg, #12355b 0%, #1f5fa8 45%, #0f7d74 100%); }
+  .banner .ico { width: 52px; height: 52px; border-radius: 13px; background: rgba(255,255,255,.16); display: grid; place-items: center; flex: none; }
+  .banner .ico svg { width: 32px; height: 32px; }
+  .banner h1 { font-size: 25px; line-height: 1.15; }
+  .banner p { font-size: 19px; opacity: .93; margin-top: 3px; }
+  .row { display: grid; grid-template-columns: 1fr 20px 1.05fr 20px 1fr 20px 1fr 20px 1fr; align-items: stretch; }
+  .arrow { display: grid; place-items: center; color: #9aa7b4; }
+  .arrow svg { width: 22px; height: 22px; stroke-width: 3.2; }
+  .card { border-radius: 14px; border: 2px solid var(--c); background: var(--cl); display: flex; flex-direction: column; overflow: hidden; }
+  .head { background: var(--c); color: #fff; padding: 8px 10px; display: flex; align-items: center; gap: 8px; }
+  .num { width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--c); font-weight: 700; font-size: 18px; display: grid; place-items: center; flex: none; }
+  .head h2 { font-size: 21px; line-height: 1.08; }
+  .icons { display: flex; justify-content: center; gap: 10px; padding: 9px 0 4px; color: var(--c); }
+  .icons span { width: 46px; height: 46px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 2px 5px rgba(0,0,0,.09); }
+  .icons svg { width: 27px; height: 27px; stroke-width: 2.1; }
+  .body { padding: 4px 9px 10px; display: flex; flex-direction: column; gap: 7px; font-size: 18.5px; line-height: 1.22; }
+  .big { font-size: 25px; font-weight: 700; color: var(--c); line-height: 1.05; text-align: center; }
+  .big small { display: block; font-size: 17px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; }
+  .chip { background: #fff; border: 1.5px solid var(--c); color: var(--c); border-radius: 999px; padding: 1px 8px; font-size: 16.5px; font-weight: 700; }
+  .line { display: flex; gap: 6px; align-items: flex-start; }
+  .line svg { width: 20px; height: 20px; flex: none; margin-top: 1px; stroke-width: 2.5; }
+  .ok svg { color: #2e7d32; } .no svg { color: #c62828; } .pt svg { color: var(--c); }
+  .box { background: #fff; border-radius: 10px; padding: 7px 8px; border-left: 5px solid var(--c); }
+  .box b { color: var(--c); }
+  .box .t { font-weight: 700; display: flex; gap: 5px; align-items: center; }
+  .box .t svg { width: 19px; height: 19px; flex: none; }
+  .nw { white-space: nowrap; }
+  .c1 { --c: var(--c1); --cl: var(--c1l); } .c2 { --c: var(--c2); --cl: var(--c2l); }
+  .c3 { --c: var(--c3); --cl: var(--c3l); } .c4 { --c: var(--c4); --cl: var(--c4l); }
+  .c5 { --c: var(--c5); --cl: var(--c5l); }
+  .mini { background: #fff; border-radius: 10px; padding: 4px 6px 0; }
+  .ribbon { border-radius: 12px; background: #f3f6f9; border: 2px dashed #b8c4cf; padding: 9px 14px; display: flex; align-items: center; gap: 12px; font-size: 19px; line-height: 1.25; }
+  .ribbon svg { width: 30px; height: 30px; color: #e09f1f; flex: none; }
+  .ribbon b { color: #12355b; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner">
+    <div class="ico"><i data-lucide="recycle"></i></div>
+    <div>
+      <h1>Low-Carbon Rare Earth Supplier Selection with Multi-Child Differential Evolution</h1>
+      <p>Cost vs. global warming potential, audited against exact Pareto fronts for every supplier limit</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="card c1">
+      <div class="head"><div class="num">1</div><h2>LCA-based<br>problem</h2></div>
+      <div class="icons"><span><i data-lucide="mountain"></i></span><span><i data-lucide="pickaxe"></i></span><span><i data-lucide="factory"></i></span></div>
+      <div class="body">
+        <div class="big">13 × 500<small>inputs × suppliers</small></div>
+        <div class="chips"><span class="chip">CN-NM</span><span class="chip">RER</span><span class="chip">RoW</span><span class="chip">BR</span></div>
+        <div class="box"><div class="t"><i data-lucide="coins"></i>min cost</div><div class="t"><i data-lucide="cloud"></i>min GWP</div></div>
+        <div class="line pt"><i data-lucide="database"></i><span>Ecoinvent, IPCC GWP-100</span></div>
+      </div>
+    </div>
+    <div class="arrow"><i data-lucide="chevron-right"></i></div>
+
+    <div class="card c2">
+      <div class="head"><div class="num">2</div><h2>Exact<br>fronts</h2></div>
+      <div class="icons"><span><i data-lucide="split"></i></span><span><i data-lucide="sigma"></i></span><span><i data-lucide="lock"></i></span></div>
+      <div class="body">
+        <div class="box"><div class="t"><i data-lucide="circle-check"></i>Separable</div>Pareto sums: <b class="nw">1,918 points</b> <b class="nw">in &lt; 1 s</b></div>
+        <div class="box"><div class="t"><i data-lucide="lock"></i>At most K suppliers</div>Dynamic programming over input partitions: <b class="nw">every K</b>, <b class="nw">&lt; 32 min</b></div>
+        <div class="line pt"><i data-lucide="scale"></i><span>Weighted-sum MILP: <b class="nw" style="color:var(--c2)">7 of 303</b> points (K = 5)</span></div>
+      </div>
+    </div>
+    <div class="arrow"><i data-lucide="chevron-right"></i></div>
+
+    <div class="card c3">
+      <div class="head"><div class="num">3</div><h2>Benchmark and<br>statistics</h2></div>
+      <div class="icons"><span><i data-lucide="chart-column"></i></span><span><i data-lucide="dna"></i></span><span><i data-lucide="trophy"></i></span></div>
+      <div class="body">
+        <div class="big">11 algorithms<small>30 paired runs, <span class="nw">K ∈ {2, 5, 13}</span></small></div>
+        <div class="line pt"><i data-lucide="sparkles"></i><span>New: <b class="nw" style="color:var(--c3)">MO-MCDE</b>, <b class="nw" style="color:var(--c3)">MO-MC-SHADE</b></span></div>
+        <div class="box"><div class="t"><i data-lucide="award"></i>Best median HV</div><b class="nw">MO-SHADE</b> <span class="nw">(K = 13, 5)</span><br><b class="nw">MOSaDE</b> (K = 2)</div>
+        <div class="line pt"><i data-lucide="shuffle"></i><span>Label order and repair shift results as much as the gaps between leaders</span></div>
+      </div>
+    </div>
+    <div class="arrow"><i data-lucide="chevron-right"></i></div>
+
+    <div class="card c4">
+      <div class="head"><div class="num">4</div><h2>Ablation<br>study</h2></div>
+      <div class="icons"><span><i data-lucide="flask-conical"></i></span><span><i data-lucide="microscope"></i></span><span><i data-lucide="puzzle"></i></span></div>
+      <div class="body">
+        <div class="big">2 × 3 × 2<small>factorial + 3 control cells, 10⁶ evaluations each</small></div>
+        <div class="line ok"><i data-lucide="circle-check"></i><span>Control of <i>F</i>, <i>Cr</i> decides quality: <span class="nw"><i>Cr</i> ≈ 0.5</span>, not adaptation</span></div>
+        <div class="line no"><i data-lucide="circle-x"></i><span>Multi-child: no significant gain, also in NSGA-II and MOPSO</span></div>
+        <div class="mini">
+          <svg viewBox="0 0 200 92" width="100%" height="88">
+            <text x="100" y="13" text-anchor="middle" font-size="15" fill="#4f5d6b">Median HV, K = 5</text>
+            <g font-size="15" fill="#1d2733" text-anchor="middle">
+              <rect x="12" y="24" width="38" height="48" rx="4" fill="#0f7d74"/><text x="31" y="89">M=1</text>
+              <rect x="60" y="31" width="38" height="41" rx="4" fill="#3d9a91"/><text x="79" y="89">M=2</text>
+              <rect x="108" y="42" width="38" height="30" rx="4" fill="#6fb6ae"/><text x="127" y="89">M=4</text>
+              <rect x="156" y="56" width="38" height="16" rx="4" fill="#c62828"/><text x="175" y="89">M=8</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="arrow"><i data-lucide="chevron-right"></i></div>
+
+    <div class="card c5">
+      <div class="head"><div class="num">5</div><h2>Decision<br>insights</h2></div>
+      <div class="icons"><span><i data-lucide="target"></i></span><span><i data-lucide="leaf"></i></span><span><i data-lucide="handshake"></i></span></div>
+      <div class="body">
+        <div class="mini">
+          <svg viewBox="0 0 200 92" width="100%" height="88">
+            <line x1="22" y1="74" x2="196" y2="74" stroke="#4f5d6b" stroke-width="1.6"/>
+            <line x1="22" y1="74" x2="22" y2="6" stroke="#4f5d6b" stroke-width="1.6"/>
+            <text x="110" y="90" text-anchor="middle" font-size="14" fill="#4f5d6b">cost</text>
+            <text x="12" y="42" text-anchor="middle" font-size="14" fill="#4f5d6b" transform="rotate(-90 12 42)">GWP</text>
+            <path d="M28 9 C 29 42, 32 58, 46 63 S 110 66, 192 68" fill="none" stroke="#2e7d32" stroke-width="3.2"/>
+            <circle cx="46" cy="63" r="6.5" fill="#e09f1f" stroke="#fff" stroke-width="2"/>
+            <text x="60" y="54" font-size="15" fill="#1d2733" font-weight="700">knee</text>
+          </svg>
+        </div>
+        <div class="line ok"><i data-lucide="trending-down"></i><span><b style="color:var(--c5)">−45.6% GWP</b> for <b style="color:var(--c5)">+10.5% cost</b></span></div>
+        <div class="line ok"><i data-lucide="users"></i><span><b style="color:var(--c5)">13 → 5</b> suppliers: <span class="nw">98.9% of HV</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ribbon">
+    <i data-lucide="lightbulb"></i>
+    <span><b>Take-home:</b> exact fronts turn the benchmark into an audit. Adaptive DE (MO-SHADE, MOSaDE) leads; extra children per parent bring no significant gain at a fixed budget, and the MC-SHADE memory helps through a crossover rate near 0.5, not adaptation.</span>
+  </div>
+</div>
+<script>lucide.createIcons();</script>
+</body>
+</html>

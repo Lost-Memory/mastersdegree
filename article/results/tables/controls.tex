@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Controls of the parameter memory (single child, midpoint correction)}}
+\label{tab:controls}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{$K = 2$} & \multicolumn{2}{c}{$K = 5$} & \multicolumn{2}{c}{$K = 13$}\\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Contrast & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$ & $\Delta$HV & $\Delta$IGD$^{+}$\\
+\midrule
+rand/1: memory $\to$ frozen memory & 0.00 (0.50) & +0.02 (0.47) & +0.58 (0.60) & \textminus{}0.22 (0.63) & 0.00 (0.42) & 0.00 (0.41)\\
+current-to-$p$best/1: memory $\to$ frozen memory & +0.55 (0.62) & \textminus{}0.12 (0.59) & \textminus{}1.23 (0.41) & +0.46 (0.42) & +1.77 (0.57) & +0.09 (0.45)\\
+rand/1, fixed $F = 0.5$: $Cr = 0.9$ $\to$ $Cr = 0.5$ & \textbf{+3.13 (0.97)} & \textbf{\textminus{}2.20 (0.97)} & \textbf{+14.36 (0.95)} & \textbf{\textminus{}4.06 (0.94)} & \textbf{+16.68 (1.00)} & \textbf{\textminus{}6.55 (1.00)}\\
+rand/1: fixed $F = Cr = 0.5$ $\to$ frozen memory & +0.04 (0.65) & \textminus{}0.07 (0.64) & +0.92 (0.68) & \textminus{}0.22 (0.67) & \textbf{+0.71 (0.94)} & \textbf{\textminus{}0.17 (0.94)}\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize Difference between the medians of the modified and the reference configuration, $\times 10^{3}$ (positive $\Delta$HV and negative $\Delta$IGD$^{+}$ are improvements), with $A_{12}$ of the modified configuration in parentheses. Bold: significant after Holm correction within the family (two-sided paired Wilcoxon test, $\alpha = 0.05$). Frozen memory: smoothing rate $c = 0$, so that every entry keeps its initial value of 0.5. The current-to-$p$best/1 cell with the memory is MO-MC-SHADE with $M = 1$.}
+\end{table*}

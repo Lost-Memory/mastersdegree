@@ -1,0 +1,30 @@
+\begin{table*}[!t]
+\centering
+\caption{\textbf{Repeated-run comparison of the eleven algorithms (30 paired runs per $K$)}}
+\label{tab:comparison}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{3}{c}{$K = 2$} & \multicolumn{3}{c}{$K = 5$} & \multicolumn{3}{c}{$K = 13$}\\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+Algorithm & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$ & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$ & HV & IGD$^{+}$ & $\bar R_{\mathrm{HV}}$\\
+\midrule
+MO-MC-SHADE & 0.9992 & 1.042 & 3.30 & 0.9921 & 2.310 & 4.63 & 0.9923 & 1.059 & 5.27\\
+MO-MCDE & 0.9931 & 5.159 & 9.83 & 0.9689 & 9.838 & 9.10 & 0.9806 & 5.132 & 8.87\\
+GDE3 & 0.9955 & 3.428 & 7.97 & 0.9703 & 10.346 & 8.93 & 0.9809 & 5.155 & 8.73\\
+MO-SHADE & 0.9993 & 0.819 & 2.47 & \textbf{0.9989}$^{\dagger}$ & 0.450$^{\dagger}$ & 2.23 & \textbf{0.9985}$^{\dagger}$ & \textbf{0.267}$^{\dagger}$ & 1.83\\
+MOSaDE & \textbf{0.9994}$^{\dagger}$ & \textbf{0.627}$^{\dagger}$ & 1.37 & 0.9987$^{\dagger}$ & \textbf{0.371}$^{\dagger}$ & 2.33 & 0.9931 & 0.842 & 3.87\\
+MOEA/D-DE & 0.9975 & 1.685 & 4.67 & 0.9865 & 5.718 & 6.03 & 0.9952 & 2.672 & 5.40\\
+MOEA/D & 0.9935 & 5.046 & 10.00 & 0.9583 & 17.594 & 10.00 & 0.9639 & 13.373 & 10.47\\
+NSGA-II & 0.9963 & 2.669 & 6.87 & 0.9852 & 5.023 & 5.10 & 0.9833 & 4.564 & 6.90\\
+SPEA2 & 0.9979 & 1.426 & 4.13 & 0.9986$^{\dagger}$ & 0.718 & 3.77 & 0.9983 & 0.414 & 3.37\\
+SMS-EMOA & 0.9943 & 4.523 & 8.87 & 0.9949 & 2.403 & 4.63 & 0.9975 & 0.548 & 4.10\\
+MOPSO & 0.9965 & 2.477 & 6.53 & 0.9712 & 16.405 & 9.23 & 0.9881 & 9.594 & 7.20\\
+\midrule
+Friedman $p$ (HV) & \multicolumn{3}{c}{$3.2\times10^{-47}$} & \multicolumn{3}{c}{$2.3\times10^{-42}$} & \multicolumn{3}{c}{$2.5\times10^{-36}$}\\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\footnotesize HV: median ratio to the hypervolume of the exact front of the same $K$; IGD$^{+}$: median, $\times 10^{3}$; $\bar R_{\mathrm{HV}}$: mean Friedman rank on HV (1 is best). Bold: numerically best median. $^{\dagger}$: best-ranked configuration, or not significantly different from it (two-sided paired Wilcoxon test, Holm correction, $\alpha = 0.05$).}
+\end{table*}
